@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "category": "Genel",
+    "question": "İlk yardımın tanımı aşağıdakilerden hangisidir?",
+    "optionA": "Ani hastalık veya yaralanmada hayatı korumak, kötüleşmeyi önlemek ve iyileşmeye destek olmak amacıyla olay yerinde yapılan hızlı ve etkili müdahalelerdir",
+    "optionB": "Sadece doktorlar tarafından yapılan tıbbi müdahaledir",
+    "optionC": "Hastanede yapılan acil cerrahi işlemlerdir",
+    "optionD": "Ambulans ekibinin uyguladığı tedavi protokolüdür",
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "category": "Genel",
+    "question": "İlk yardımcının en öncelikli yapması gereken nedir?",
+    "optionA": "Hasta/yaralıya hemen müdahale etmek",
+    "optionB": "112'yi aramak",
+    "optionC": "Önce kendi can güvenliğini sağlamak",
+    "optionD": "Etraftan yardım istemek",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 3,
+    "category": "Genel",
+    "question": "Bilinci yerinde olmayan bir hasta/yaralıda rıza durumu nasıl değerlendirilir?",
+    "optionA": "Rıza alınmadan müdahale edilmez",
+    "optionB": "Rıza alınmış kabul edilerek gerekli ilk yardım yapılır",
+    "optionC": "Sadece 112 aranır, müdahale edilmez",
+    "optionD": "Yakınları gelene kadar beklenir",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 4,
+    "category": "Genel",
+    "question": "Trafik kazası sonrası uyarı işaretleri şehir içinde en az kaç metre mesafeye yerleştirilmelidir?",
+    "optionA": "15 metre",
+    "optionB": "30 metre",
+    "optionC": "50 metre",
+    "optionD": "100 metre",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 5,
+    "category": "Genel",
+    "question": "Hasta/yaralıyı değerlendirmede birincil kontrolde ilk yapılması gereken nedir?",
+    "optionA": "Kanama kontrolü",
+    "optionB": "Kırık kontrolü",
+    "optionC": "Yanıtın (bilincin) değerlendirilmesi",
+    "optionD": "Vücut ısısının ölçülmesi",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 6,
+    "category": "Vücut",
+    "question": "Beyin oksijensizliğe herhangi bir hasarlanma olmadan en fazla kaç dakika dayanabilir?",
+    "optionA": "1-2 dakika",
+    "optionB": "4-6 dakika",
+    "optionC": "8-10 dakika",
+    "optionD": "10-15 dakika",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "category": "Vücut",
+    "question": "Aşağıdakilerden hangisi dolaşım sisteminin yapılarından biri DEĞİLDİR?",
+    "optionA": "Kalp",
+    "optionB": "Damarlar",
+    "optionC": "Kan",
+    "optionD": "Akciğerler",
+    "correctAnswer": "D"
+  },
+  {
+    "id": 8,
+    "category": "Taşıma",
+    "question": "Rentek manevrası ne amaçla kullanılır?",
+    "optionA": "Kırık tespiti için",
+    "optionB": "Araç içindeki hasta/yaralının omurgasını koruyarak tahliye edilmesi için",
+    "optionC": "Kanama kontrolü için",
+    "optionD": "Solunum desteği vermek için",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 9,
+    "category": "Taşıma",
+    "question": "Bilinci açık olan çocuklar veya zayıf yetişkinler için uygun taşıma tekniği hangisidir?",
+    "optionA": "Sürükleme yöntemi",
+    "optionB": "İtfaiyeci yöntemi",
+    "optionC": "Kucakta taşıma (Önde Beşik) yöntemi",
+    "optionD": "Sırtta taşıma",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 10,
+    "category": "Taşıma",
+    "question": "Taşıma sırasında hasta/yaralı en az kaç destek noktasından kavranmalıdır?",
+    "optionA": "2",
+    "optionB": "4",
+    "optionC": "6",
+    "optionD": "8",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 11,
+    "category": "TYD-OED",
+    "question": "OED (Otomatik Eksternal Defibrilatör) ne işe yarar?",
+    "optionA": "Kan basıncını ölçer",
+    "optionB": "Kalbe şok vererek normal ritmi sağlar",
+    "optionC": "Solunum desteği verir",
+    "optionD": "Kırıkları tespit eder",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 12,
+    "category": "TYD-OED",
+    "question": "Ani kalp durmasından sonra her gecikilen dakikada hayatta kalma şansı yüzde kaç düşer?",
+    "optionA": "%3-5",
+    "optionB": "%5-8",
+    "optionC": "%10-12",
+    "optionD": "%15-20",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 13,
+    "category": "TYD-OED",
+    "question": "OED hangi durumda kullanılmamalıdır?",
+    "optionA": "Gebe hastalarda",
+    "optionB": "Kalp pili olan hastalarda",
+    "optionC": "Islak ve metal zeminde",
+    "optionD": "Yaşlı hastalarda",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 14,
+    "category": "TYD-OED",
+    "question": "Yaşam zincirinin halkaları arasında aşağıdakilerden hangisi yer ALMAZ?",
+    "optionA": "Ani kalp durmasının hızlıca tanınması",
+    "optionB": "Erken göğüs basısına başlanması",
+    "optionC": "OED ile erken defibrilasyon",
+    "optionD": "İlaç tedavisine başlanması",
+    "correctAnswer": "D"
+  },
+  {
+    "id": 15,
+    "category": "Hava Yolu",
+    "question": "Tam hava yolu tıkanıklığında bilinçli bir kişiye sırt vuruları başarısız olursa ne yapılır?",
+    "optionA": "Karın basısı uygulanır",
+    "optionB": "Ağızdan ağıza solunum yapılır",
+    "optionC": "Parmakla yabancı cisim çıkarılmaya çalışılır",
+    "optionD": "Su içirilir",
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "category": "Hava Yolu",
+    "question": "Kısmi hava yolu tıkanıklığında ilk yapılması gereken nedir?",
+    "optionA": "Karın basısı uygulamak",
+    "optionB": "Sırt vuruları yapmak",
+    "optionC": "Kişiyi öksürmeye teşvik etmek",
+    "optionD": "TYD başlatmak",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 17,
+    "category": "Hava Yolu",
+    "question": "Hamile kadınlarda tam hava yolu tıkanıklığında karın basısı yerine ne uygulanır?",
+    "optionA": "Sırt vurusu",
+    "optionB": "Göğüs basısı",
+    "optionC": "Heimlich manevrası",
+    "optionD": "Parmak süpürme",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "category": "Hava Yolu",
+    "question": "Karın basısında yumruk nereye yerleştirilir?",
+    "optionA": "Göğüs kemiğinin üzerine",
+    "optionB": "Göbek deliği ile iman tahtasının ucu arasına",
+    "optionC": "Göbek deliğinin altına",
+    "optionD": "Kaburgaların üzerine",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 19,
+    "category": "Bilinç",
+    "question": "Bilinç durumu değerlendirmesinde kullanılan AVPU (USAY) kısaltmasındaki 'U' neyi ifade eder?",
+    "optionA": "Uyanık",
+    "optionB": "Uyuşuk",
+    "optionC": "Uyarı",
+    "optionD": "Uzak",
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "category": "Bilinç",
+    "question": "Bayılma (senkop) durumunda aşağıdakilerden hangisi YAPILMAMALIDIR?",
+    "optionA": "Düz zemine sırt üstü yatırmak",
+    "optionB": "Sıkan giysileri gevşetmek",
+    "optionC": "Kokulu maddeler (kolonya) koklatmak",
+    "optionD": "Şok pozisyonuna getirmek",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 21,
+    "category": "Bilinç",
+    "question": "İnme (felç) belirtilerini tanımada kullanılan ölçek hangisidir?",
+    "optionA": "AVPU",
+    "optionB": "FAST",
+    "optionC": "GCS",
+    "optionD": "ABCDE",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 22,
+    "category": "Bilinç",
+    "question": "Aşağıdakilerden hangisi bilinç bozukluğu yapan nedenlerden biri DEĞİLDİR?",
+    "optionA": "Kan şekeri düşüklüğü",
+    "optionB": "Sara (epilepsi) nöbeti",
+    "optionC": "Kırık",
+    "optionD": "Sıcak çarpması",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 23,
+    "category": "Kanama",
+    "question": "Atar damar kanamasının özelliği aşağıdakilerden hangisidir?",
+    "optionA": "Koyu renkli ve yavaş akar",
+    "optionB": "Kalp atımıyla uyumlu fışkırır, açık renklidir",
+    "optionC": "Sızıntı şeklinde akar",
+    "optionD": "Kendi kendine durur",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 24,
+    "category": "Kanama",
+    "question": "Ortalama 70 kg bir kişinin vücudunda yaklaşık kaç litre kan bulunur?",
+    "optionA": "2-3 litre",
+    "optionB": "3-4 litre",
+    "optionC": "5-6 litre",
+    "optionD": "7-8 litre",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 25,
+    "category": "Kanama",
+    "question": "Dış kanamalarda yara üzerine en az kaç dakika doğrudan bası uygulanmalıdır?",
+    "optionA": "1 dakika",
+    "optionB": "3 dakika",
+    "optionC": "5 dakika",
+    "optionD": "10 dakika",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 26,
+    "category": "Kanama",
+    "question": "Turnike aşağıdaki bölgelerden hangisine uygulanır?",
+    "optionA": "Ön kol ve bacak",
+    "optionB": "Kol (üst kol) ve uyluk gibi tek kemikli bölgeler",
+    "optionC": "El ve ayak",
+    "optionD": "Eklem üzeri",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 27,
+    "category": "Kanama",
+    "question": "Şok pozisyonunda hasta/yaralının ayakları yaklaşık kaç derece kaldırılır?",
+    "optionA": "10-20 derece",
+    "optionB": "30-60 derece",
+    "optionC": "70-80 derece",
+    "optionD": "90 derece",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 28,
+    "category": "Şok",
+    "question": "Aşağıdakilerden hangisi şok çeşitlerinden biri DEĞİLDİR?",
+    "optionA": "Hemorajik şok",
+    "optionB": "Kardiyojenik şok",
+    "optionC": "Anafilaktik şok",
+    "optionD": "Termik şok",
+    "correctAnswer": "D"
+  },
+  {
+    "id": 29,
+    "category": "Şok",
+    "question": "Kalp krizi şüphesinde hasta hangi pozisyona getirilmelidir?",
+    "optionA": "Sırt üstü düz yatırılır",
+    "optionB": "Rahat bir pozisyonda oturtulur (yarı eğimli)",
+    "optionC": "Yüzüstü yatırılır",
+    "optionD": "Şok pozisyonuna getirilir",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 30,
+    "category": "Şok",
+    "question": "Aşağıdakilerden hangisi şok belirti ve bulgularından biri DEĞİLDİR?",
+    "optionA": "Hızlı ve zayıf nabız",
+    "optionB": "Soğuk ve nemli cilt",
+    "optionC": "Yüksek tansiyon",
+    "optionD": "Bilinç seviyesinde azalma",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 31,
+    "category": "Yaralanma",
+    "question": "Baş yaralanmasında kulaktan kan veya sıvı geliyorsa ne yapılmalıdır?",
+    "optionA": "Kanama durdurulmaya çalışılır",
+    "optionB": "Kulağa pamuk tıkanır",
+    "optionC": "Temiz bir bez hafifçe sabitlenir ve mümkünse kişi o tarafa çevrilir",
+    "optionD": "Kulak yıkanır",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 32,
+    "category": "Yaralanma",
+    "question": "Açık göğüs yaralanmasında yaralı hangi pozisyona getirilmelidir?",
+    "optionA": "Sırt üstü düz",
+    "optionB": "Yarı oturur pozisyon, yarasının olduğu tarafa eğik",
+    "optionC": "Yüzüstü",
+    "optionD": "Şok pozisyonu",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 33,
+    "category": "Yaralanma",
+    "question": "Göğse saplanmış bir cisim durumunda ne yapılmalıdır?",
+    "optionA": "Cisim hemen çıkarılır",
+    "optionB": "Cisim kesinlikle çıkarılmaz, bulunduğu pozisyonda sabitlenir",
+    "optionC": "Cisim itilerek daha derine sokulur",
+    "optionD": "Cisim kısa sürede çekilerek çıkarılır",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 34,
+    "category": "Boğulma",
+    "question": "Sudan çıkarılan ve nefes alan kişiye ilk olarak ne yapılmalıdır?",
+    "optionA": "Göğüs basısı uygulanır",
+    "optionB": "Derlenme pozisyonuna getirilir ve sıcak tutulur",
+    "optionC": "Su içirilir",
+    "optionD": "Sırt üstü yatırılıp ayakları kaldırılır",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 35,
+    "category": "Boğulma",
+    "question": "Boğulma vakalarında hastaların yüzde kaçı olay sonrası kusar?",
+    "optionA": "%20",
+    "optionB": "%40",
+    "optionC": "%60",
+    "optionD": "%80",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 36,
+    "category": "Kırık",
+    "question": "Açık kırığın kapalı kırıktan en önemli farkı nedir?",
+    "optionA": "Daha az ağrılıdır",
+    "optionB": "Kırığın üzerindeki cilt sağlam değildir ve enfeksiyon riski yüksektir",
+    "optionC": "Sadece çocuklarda görülür",
+    "optionD": "Kanama olmaz",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 37,
+    "category": "Kırık",
+    "question": "Kırık şüphesi olan yaralıya aşağıdakilerden hangisi kesinlikle yapılmamalıdır?",
+    "optionA": "Kırık bölgeyi sabitleme",
+    "optionB": "112 acil yardım numarasını arama",
+    "optionC": "Su dahil yiyecek veya içecek verme",
+    "optionD": "Yaralıyı sakinleştirme",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 38,
+    "category": "Kırık",
+    "question": "Çıkık ile kapalı kırığı ayırt etmek zorsa ne yapılmalıdır?",
+    "optionA": "Eklemi yerine oturtmaya çalışılmalı",
+    "optionB": "Yaralanma kırık olarak kabul edilmeli",
+    "optionC": "Ağrı kesici verilmeli",
+    "optionD": "Buz uygulaması yapılmalı",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 39,
+    "category": "Isırık",
+    "question": "Hayvan ısırığında ısırık yeri ne kadar süre su ve sabunla yıkanmalıdır?",
+    "optionA": "1-2 dakika",
+    "optionB": "5 dakika",
+    "optionC": "10-15 dakika",
+    "optionD": "20 dakika",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 40,
+    "category": "Isırık",
+    "question": "Kene çıkartılırken aşağıdakilerden hangisi YAPILMAMALIDIR?",
+    "optionA": "İnce cımbız kullanmak",
+    "optionB": "Baş kısmından tutarak yukarı çekmek",
+    "optionC": "Vazelin veya benzin sürmek",
+    "optionD": "Eldiven giymek",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 41,
+    "category": "Isırık",
+    "question": "Yılan ısırığında aşağıdakilerden hangisi YAPILMAMALIDIR?",
+    "optionA": "Hasta/yaralıyı sakinleştirmek",
+    "optionB": "Yaranın üzerine soğuk veya buz uygulaması yapmak",
+    "optionC": "Takıları çıkarmak",
+    "optionD": "112'yi aramak",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 42,
+    "category": "Zehir",
+    "question": "Ağız yoluyla zehirlenen kişiye ne yapılmalıdır?",
+    "optionA": "Kusturulmalıdır",
+    "optionB": "Bol su içirilmelidir",
+    "optionC": "Süt içirilmelidir",
+    "optionD": "Kesinlikle kusturulmaz ve yiyecek-içecek verilmez",
+    "correctAnswer": "D"
+  },
+  {
+    "id": 43,
+    "category": "Zehir",
+    "question": "Ulusal Zehir Danışma Merkezi'nin (UZEM) telefon numarası kaçtır?",
+    "optionA": "112",
+    "optionB": "114",
+    "optionC": "155",
+    "optionD": "182",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 44,
+    "category": "Zehir",
+    "question": "Solunum yolu ile zehirlenmede ilk yapılması gereken nedir?",
+    "optionA": "Hasta/yaralıyı kusturmak",
+    "optionB": "Hasta/yaralıyı temiz havaya çıkarmak",
+    "optionC": "Ağızdan ağıza solunum yapmak",
+    "optionD": "Su içirmek",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 45,
+    "category": "Yanık",
+    "question": "Termal yanıkta yanık bölge en az kaç dakika soğuk su altında tutulmalıdır?",
+    "optionA": "5 dakika",
+    "optionB": "10 dakika",
+    "optionC": "20 dakika",
+    "optionD": "30 dakika",
+    "correctAnswer": "C"
+  },
+  {
+    "id": 46,
+    "category": "Yanık",
+    "question": "Yanık yüzeyine aşağıdakilerden hangisi sürülmemelidir?",
+    "optionA": "Soğuk su",
+    "optionB": "Diş macunu, yoğurt ve merhem gibi maddeler",
+    "optionC": "Steril gazlı bez",
+    "optionD": "Plastik streç film",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 47,
+    "category": "Yanık",
+    "question": "Kimyasal yanıkta en önemli belirleyici faktör nedir?",
+    "optionA": "Kimyasal maddenin türü",
+    "optionB": "Cilt ile kimyasal maddenin temas süresi",
+    "optionC": "Hava sıcaklığı",
+    "optionD": "Hastanın yaşı",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 48,
+    "category": "Yabancı Cisim",
+    "question": "Göze yabancı cisim kaçtığında göz hangi yönde yıkanmalıdır?",
+    "optionA": "Dıştan içe doğru",
+    "optionB": "Burun tarafından başlayarak dışa doğru",
+    "optionC": "Yukarıdan aşağıya",
+    "optionD": "Aşağıdan yukarıya",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 49,
+    "category": "Yabancı Cisim",
+    "question": "Kulağa böcek girdiğinde ne yapılmalıdır?",
+    "optionA": "Kulağa sıcak su dökülür",
+    "optionB": "Etkilenen kulak üstte olacak şekilde ılık su dökülür",
+    "optionC": "Böcek cımbızla çıkarılır",
+    "optionD": "Kulağa pamuk tıkanır",
+    "correctAnswer": "B"
+  },
+  {
+    "id": 50,
+    "category": "Yabancı Cisim",
+    "question": "Buruna yabancı cisim kaçmasında aşağıdakilerden hangisi YAPILMAMALIDIR?",
+    "optionA": "Kişiyi sakinleştirmek",
+    "optionB": "Ağızdan nefes almasını söylemek",
+    "optionC": "Cımbız veya şiş ile cismi çıkarmaya çalışmak",
+    "optionD": "Sağlık kuruluşuna yönlendirmek",
+    "correctAnswer": "C"
+  }
+]

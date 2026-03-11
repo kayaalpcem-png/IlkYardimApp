@@ -1,0 +1,1434 @@
+[
+  {
+    "id": 1,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "İlk yardım nedir?",
+    "back": "Beklenmedik hastalık ya da yaralanma anında:\n• Yaşamı sürdürmek\n• Durumun ağırlaşmasını engellemek\n• Toparlanma sürecine katkıda bulunmak\niçin olay yerinde gerçekleştirilen acil girişimler"
+  },
+  {
+    "id": 2,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "İlk yardımcı kimdir?",
+    "back": "Resmi müfredata göre eğitimini tamamlamış ve ilk yardımcı SERTİFİKASI almış kişidir."
+  },
+  {
+    "id": 3,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "İlk yardımcının özellikleri?",
+    "back": "• İlk önce kendi güvenliğini sağlar\n• Soğukkanlı, kararlı ve çözüm odaklı\n• Temel anatomi bilgisine sahip\n• Acil yardım hattını arayabilir\n• Etraftaki insanları yönlendirebilir\n• Etkili iletişim kurar"
+  },
+  {
+    "id": 4,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "İlk yardımın 4 amacı?",
+    "back": "1. Yaşamın devamını sağlamak\n2. Tablonun ağırlaşmasını durdurmak\n3. Toparlanma sürecini kolaylaştırmak\n4. Hastayı güvenli biçimde sağlık ekibine ulaştırmak"
+  },
+  {
+    "id": 5,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Rıza alma kuralları?",
+    "back": "• Bilinçli hasta → kendisinden sözlü/baş hareketi\n• 18 yaş altı → ebeveyn/vasiden\n• Bilinci kapalı → rıza alınmış KABUL EDİLİR\n• Reddederse → yakınlarda kal, 112'yi ara"
+  },
+  {
+    "id": 6,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Olay yeri değerlendirme adımları?",
+    "back": "1. Olayın ne olduğunu anla\n2. Tehlike varsa ortamdan uzaklaş\n3. Hasta/çevredekileri koru\n4. Trafik/yangın/elektrik riski değerlendir\n5. Güvensizse 112'yi ara"
+  },
+  {
+    "id": 7,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Trafik kazasında uyarı işareti mesafesi?",
+    "back": "Yerleşim alanlarında: asgari 30 m\nŞehirlerarası yollarda: asgari 150 m\n\n⚠️ Araç motorlarını kapat, el frenlerini çek, lastiklere takoz koy"
+  },
+  {
+    "id": 8,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Hasta değerlendirmede 3 adım?",
+    "back": "Adım 1: İlk bakış → yanıt veriyor mu, nefes var mı, kanama var mı?\nAdım 2: Baştan ayağa tarama → gözle ve elle kontrol\nAdım 3: Öykü toplama → olay seyri, şikâyet, ilaç, alerji"
+  },
+  {
+    "id": 9,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Birincil kontrolde hatırlama soruları?",
+    "back": "'İyi misiniz?' → tepki veriyorsa:\n• Adın ne?\n• Şu an neredesin?\n• Kaçıncı aydayız?\n• Başına ne geldi?\n(Farkındalık düzeyi ölçülür)"
+  },
+  {
+    "id": 10,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Hasta ne zaman hareket ettirilir?",
+    "back": "Temel ilke: OLDUĞU YERDE BIRAK!\nİstisnalar:\n• Mevcut konumu can tehlikesi yaratıyorsa\n• Ortam güvenli kılınamıyorsa\n• Sağlık ekibinin ulaşması uzun sürecekse"
+  },
+  {
+    "id": 11,
+    "category": "Vücut Sistemleri",
+    "icon": "🫀",
+    "color": "#9B59B6",
+    "front": "Dolaşım sistemi yapıları?",
+    "back": "KALP: Göğüs kafesinin ortasında\nDAMARLAR:\n• Atar damar → temiz kan\n• Toplar damar → kirli kan\n• Kılcal damar → bağlantı\nKAN: Vücut ağırlığının ~%8'i (70kg=5-6 lt)"
+  },
+  {
+    "id": 12,
+    "category": "Vücut Sistemleri",
+    "icon": "🫀",
+    "color": "#9B59B6",
+    "front": "Solunum sistemi?",
+    "back": "Hava yolu: Ağız/burun → yutak → gırtlak → bronşlar → akciğerler\nTemel işlevi: Dışarıdan oksijen almak, metabolizma artığı CO₂'yi vermek"
+  },
+  {
+    "id": 13,
+    "category": "Vücut Sistemleri",
+    "icon": "🫀",
+    "color": "#9B59B6",
+    "front": "Sinir sistemi — neden çok önemli?",
+    "back": "Beyin + omurilik (ana organlar)\n• Sinir hücreleri KENDİNİ YENİLEYEMEZ\n• Beyin oksijensizliğe 4-6 dk dayanır\n• Solunum/dolaşım bozulmasından EN HIZLI etkilenir"
+  },
+  {
+    "id": 14,
+    "category": "Vücut Sistemleri",
+    "icon": "🫀",
+    "color": "#9B59B6",
+    "front": "Kas-İskelet, Sindirim, Boşaltım, Cilt?",
+    "back": "KAS-İSKELET: Kemik, kas, bağ, eklem\nSİNDİRİM: Ağız→anüs + karaciğer, pankreas\nBOŞALTIM: Böbrekler → kanı süzer\nCİLT: En büyük organ → koruma, ısı, duyu"
+  },
+  {
+    "id": 15,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "Taşıma temel kuralları?",
+    "back": "• Güçlü kas gruplarını kullan\n• Diz ve kalça bük (sırt koru)\n• Baş düz tut, yavaş adımla\n• Ani dönmeden kaçın\n• En az 6 destek noktasından kavra\n• Hızlı ama güvenli taşı"
+  },
+  {
+    "id": 16,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "Rentek manevrası nedir?",
+    "back": "Araç içinden yaralı çıkarma\n(Patlama/yangın/solunum durması)\n• Emniyet kemeri aç\n• Yanağını yanağına daya, çene kavra\n• Baş-boyun-omurga hizasıyla çek\n⚠️ Hava yastığı kontrolü yap"
+  },
+  {
+    "id": 17,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "5 tek kişilik taşıma tekniği?",
+    "back": "1. Sürükleme → iri/kilolu, dar alan\n2. Kucakta (Önde Beşik) → bilinçli çocuk/zayıf yetişkin\n3. Yan Koltuk Desteği → hafif, yürüyebilen\n4. Sırtta Taşıma (Denk Kayışı)\n5. İtfaiyeci Yöntemi (omuzda)"
+  },
+  {
+    "id": 18,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "Taşımada sorumlu kişi ve kayıt?",
+    "back": "• Sorumlu kişi → BAŞ ve BOYNU tutar\n• Hareketler için KOMUT verir\n• Nakilde değişiklikler kayıt altına alınır"
+  },
+  {
+    "id": 19,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "OED nedir ve kim kullanabilir?",
+    "back": "Otomatik Eksternal Defibrilatör\nPedlerle kalbe ŞOK veren taşınabilir cihaz\n• Eğitim almış herkes kullanabilir\n• Sesli/görsel komutlarla yönlendirir\n• Sadece tehlikeli ritimler için şok önerir"
+  },
+  {
+    "id": 20,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "OED'de zaman neden kritik?",
+    "back": "3-5 dk içinde şok → %50-70 sağkalım\nHer geciken dakikada → %10-12 DÜŞÜŞ!"
+  },
+  {
+    "id": 21,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "OED çeşitleri?",
+    "back": "Tam otomatik: Şoku KENDİSİ verir\nYarı otomatik: ŞOK DÜĞMESINE ilkyardımcı basar\n\nHer ikisi de sesli/görsel komutlarla yönlendirir"
+  },
+  {
+    "id": 22,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "OED ped kuralları?",
+    "back": "• Göğüs KURU olmalı\n• Kıllıysa tıraş et\n• İlaç bantları → çıkar\n• Açık yara üzerine yapıştırma\n• Kalp pili → 2.5 cm UZAĞINA\n• Gebede kullanılabilir"
+  },
+  {
+    "id": 23,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "OED ne zaman KULLANILMAZ?",
+    "back": "❌ Yağmur / ıslak / metal zemin\n❌ Yanıcı gaz / yoğun oksijen\n❌ Sürekli oksijen → kesilmeli\n\nÇözüm: Kuru zemine çek, göğsü kurula"
+  },
+  {
+    "id": 24,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "OED sonrası yaşam belirtisi dönerse?",
+    "back": "• Kurtarma (yan yatış) pozisyonuna al\n• Cihazı KAPAMA, pedleri SÖKME\n• OED izlemeyi sürdürür, gerekirse yeniden şok önerir\n• Ambulans gelene dek gözlemle"
+  },
+  {
+    "id": 25,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Yaşam zinciri nedir?",
+    "back": "1. Erken tanıma + 112\n2. Erken göğüs basısı\n3. Erken OED ile defibrilasyon\n\nBir halkadaki eksiklik → başarı düşer"
+  },
+  {
+    "id": 26,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Erişkin TYD adımları (sırayla)?",
+    "back": "1. Güvenlik sağla\n2. Omza dokun + 'İyi misiniz?'\n3. Yanıt yoksa → 112 + OED iste\n4. Ağız kontrolü → baş geri çene yukarı\n5. Solunum kontrolü\n6. Solunum var → derlenme\n7. Solunum yok → göğüs basısı"
+  },
+  {
+    "id": 27,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Göğüs basısı yeri ve tekniği?",
+    "back": "YER: İman tahtası tam ortası\n• İki el üst üste, parmaklar kenetli\n• Kollar dik, dirsekler bükülmeden\n• Derinlik: en az 5 cm\n• Hız: dk'da 100-120 bası"
+  },
+  {
+    "id": 28,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Havayolu açma manevrası?",
+    "back": "BAŞ GERİ - ÇENE YUKARI\n• Bir el alnı geriye it\n• Diğer el çeneyi kaldır\n\n⚠️ Görünen cisim → parmak süpürme (tek hamle, eminsen)"
+  },
+  {
+    "id": 29,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "OED analizi sırasında dikkat?",
+    "back": "• Analiz yaparken DOKUNMA\n• Şok verirken DOKUNMA\n• OED solunumu DEĞERLENDİRMEZ\n(İlkyardımcı kendisi yapmalı)"
+  },
+  {
+    "id": 30,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Kısmi vs Tam tıkanıklık farkı?",
+    "back": "KISMI: Konuşabilir, öksürebilir, az nefes, ıslık sesi\nTAM: Konuşamaz, öksüremez, nefes alamaz, panik, ellerini boyna (evrensel boğulma işareti), morarma"
+  },
+  {
+    "id": 31,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Kısmi tıkanıklıkta ilk yardım?",
+    "back": "• ÖKSÜRMEYE TEŞVİK ET\n• Başka bir şey yapma\n• Yalnız bırakma\n• Öksürükte yetersizlik → sırt vurularına geç"
+  },
+  {
+    "id": 32,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Tam tıkanıklık — bilinçli hasta?",
+    "back": "5 SIRT VURUSU (kürek kemikleri arası, öne eğik)\n↓ başarısızsa\n5 KARIN BASISI\n↓ dönüşümlü tekrarla\n\n⚠️ Tek teknikle %50'si rahatlamaz → kombinasyon"
+  },
+  {
+    "id": 33,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Karın basısı nasıl uygulanır?",
+    "back": "• Arkasında dur, kolları karna sar\n• Öne eğdir\n• Yumruk: göbek-iman tahtası arası\n• Diğer elle kavra\n• İçe + YUKARI keskin çek × 5"
+  },
+  {
+    "id": 34,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Hamile/obez kişide tıkanıklık?",
+    "back": "Karın basısı YERINE → GÖĞÜS BASISI\n(Hamileliğin 20. hafta ve sonrası)\n\nArkadan göğsü sar, iman tahtası alt yarısı"
+  },
+  {
+    "id": 35,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Tıkanıklıkta bilinç kaybı olursa?",
+    "back": "• Dikkatlice yere yatır\n• 112 ara\n• TEMEL YAŞAM DESTEĞİNE başla"
+  },
+  {
+    "id": 36,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Çocuklarda hava yolu tıkanıklığı?",
+    "back": "1 yaş üstü → YETİŞKİNLE AYNI\nNedenler: Yemek, bozuk para, oyuncaklar\nBelirtiler: Ani öksürük, öğürme, nefes alamama"
+  },
+  {
+    "id": 37,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Parmak süpürme kuralı?",
+    "back": "✅ Sadece GÖRÜNEN + KATI cisimde\n✅ Çıkarılacağından EMİN olunursa\n✅ TEK HAMLE ile\n\n❌ Emin değilsen DOKUNMA\n❌ Arkaya İTME\n❌ Rastgele süpürme"
+  },
+  {
+    "id": 38,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Yetişkinlerde tıkanıklık risk faktörleri?",
+    "back": "• Bilinç düzeyinde azalma\n• İlaç/alkol kullanımı\n• Nörolojik bozukluklar (felç, bunama)\n• Solunum hastalıkları\n• Yaşlılık"
+  },
+  {
+    "id": 39,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Bilinç, bilinç bozukluğu ve koma?",
+    "back": "BİLİNÇ: Kendinden ve çevreden haberdar olma\nBOZUKLUK: Hafif uyku→derin uyku arası\nKOMA: Gözler kapalı, uyandırılamayan, refleksler azalmış"
+  },
+  {
+    "id": 40,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "USAY (AVPU) bilinç değerlendirmesi?",
+    "back": "U → Uyanık mı?\nS → Sesli uyarana yanıt?\nA → Ağrılı uyarana yanıt?\nY → Yanıtsız (hiçbir tepki yok)"
+  },
+  {
+    "id": 41,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Bilinç bozukluğu yapan nedenler?",
+    "back": "• Kafa/beyin yaralanması, inme, kitle\n• İlaç aşırı doz / uyuşturucu\n• Sıcak çarpması\n• Tansiyon düşmesi\n• Kan şekeri düşüklüğü\n• Sara nöbeti\n• Zehirli gaz solunması"
+  },
+  {
+    "id": 42,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Bilinç bozukluğunda ilk yardım?",
+    "back": "1. USAY ile değerlendir\n2. 112 ara\n3. Yaşamsal bulgu yoksa → TYD\n4. Bilinç kapalı + yaralanma yok → derlenme\n5. Bilinç açık ama kötü → şok pozisyonu\n6. 112 gelene kadar yanında kal"
+  },
+  {
+    "id": 43,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Bayılma nedenleri ve belirtileri?",
+    "back": "NEDENLER: Aşırı stres, bunaltıcı sıcak, bitkinlik, ani ayağa kalkış, düşük şeker veya tansiyon\n\nBELİRTİLER: Sersemlik, mide bulantısı, terleme, kalp hızlanması, solgun-soğuk ten, göz kararması, kulak çınlaması"
+  },
+  {
+    "id": 44,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Bayılmada ilk yardım + YAPILMAYACAKLAR?",
+    "back": "✅ Düz zemine sırt üstü\n✅ Şok pozisyonu\n✅ Giysileri gevşet\n✅ Hamile 20+hafta → sol tarafa\n\n❌ Sandalyeye oturtma\n❌ Kolonya koklatma\n❌ Yiyecek-içecek verme\n❌ Tokat atma"
+  },
+  {
+    "id": 45,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Bayılayazma manevraları?",
+    "back": "ÜST: Elleri kenetleyip zıt yönlere çek, yumruk sık, boynu öne eğ\nALT: Çömel, bacakları çaprazla, kasları ger\n\n❌ Göğüs ağrısı/kaza/kanama varsa YAPTIRMA"
+  },
+  {
+    "id": 46,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "İnme (felç) — FAST ölçeği?",
+    "back": "F → Face: Yüzde düşüklük\nA → Arm: Kol kaldıramama\nS → Speech: Konuşma bozukluğu\nT → Time: Zaman kaybetme, 112!\n\nAni uyuşma, görme kaybı, şiddetli baş ağrısı"
+  },
+  {
+    "id": 47,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "3 dış kanama tipi?",
+    "back": "ARTER: Basınçlı, canlı kırmızı → EN CİDDİ\nVEN: Koyu renkli, düşük basınçlı akış\nKAPİLER: Hafif sızma, en yaygın\n\n⚠️ Aynı yaralıda üçü birlikte olabilir!"
+  },
+  {
+    "id": 48,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Kan kaybı tehlikesi?",
+    "back": "Yetişkinde dolaşan kan → yaklaşık 5-6 litre\n1 litre+ hızlı kayıp → ŞOK + ÖLÜM\n\nCiddiyet: Hız + bölge + miktar + yaş"
+  },
+  {
+    "id": 49,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Dış kanama ilk yardım sırası?",
+    "back": "1. Sakinleştir, sırt üstü yatır\n2. Takıları çıkar, yarayı aç\n3. Doğrudan BASI (en az 5 dk)\n4. İlk bez → KALDIRMA, üstüne ekle\n5. 10 dk durmazsa → daha sıkı\n6. Basınçlı bandaj → turnike"
+  },
+  {
+    "id": 50,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Basınçlı bandaj avantajları?",
+    "back": "• Kısa süre hastadan ayrılma\n• 112 aramak için zaman\n• Nakilde kolaylık\n• Diğer yaralılara müdahale\n\n⚠️ Sıkılık: Artan ağrı, uyuşma, renk değişikliği"
+  },
+  {
+    "id": 51,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Turnike kuralları?",
+    "back": "• TEK KEMİKLİ bölge (kol/uyluk)\n• Ön kol/bacağa UYGULANMAZ (kopma hariç)\n• Eklem üzerine DEĞİL\n• 5-10 cm genişlik, ip/tel KULLANMA\n• Saat yaz, üzerini örtme, 'T' yaz\n• GEVŞETİLMEZ"
+  },
+  {
+    "id": 52,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Şok pozisyonu?",
+    "back": "• Sırt üstü yatır\n• Ayakları 30-60° kaldır\n• Bacak altına destek\n• Üzerini ört (aşırı ısıtma)\n• Ağrıda ayak kaldırma\n• Yiyecek-içecek VERİLMEZ"
+  },
+  {
+    "id": 53,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "İç kanama belirti ve bulguları?",
+    "back": "• Ağız/burun/kulak/makattan kan\n• Hızlı solunum + nabız\n• Soğuk, soluk, nemli cilt\n• Karın/göğüs ağrısı/şişlik\n• Bilinç değişikliği\n\n⚠️ Dışarı kanama GÖRÜNMEZ"
+  },
+  {
+    "id": 54,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "İç kanama ilk yardım?",
+    "back": "• 112 ara, sırt üstü yatır\n• Hareket ettirme, hava yolu aç\n• Ağızdan kan → sağ yana çevir\n• Öksürürken kan → oturur pozisyon\n• Kanlı örnekleri ATMA\n• 2-3 dk'da bir kontrol"
+  },
+  {
+    "id": 55,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Uzuv kopması ilk yardım?",
+    "back": "YARALIYA: Bası / bandaj / turnike\nKOPAN PARÇA:\n• Temiz bezle sar\n• Naylon poşete koy\n• Buz dolu kaba (doğrudan buz DEĞMESİN)\n• Sağlık ekibine teslim"
+  },
+  {
+    "id": 56,
+    "category": "Şok & Göğüs",
+    "icon": "❤️‍🩹",
+    "color": "#8E44AD",
+    "front": "Şok nedir?",
+    "back": "Dokulara yeterli oksijen ulaşamaması\n→ Hayatı tehdit eder\n→ Kalıcı organ hasarı + ölüm riski\n→ Acil tedavi şart"
+  },
+  {
+    "id": 57,
+    "category": "Şok & Göğüs",
+    "icon": "❤️‍🩹",
+    "color": "#8E44AD",
+    "front": "4 şok çeşidi?",
+    "back": "1. Kan/sıvı kaybı → Hemorajik + Hipovolemik\n2. Kalp → Kardiyojenik\n3. Tıkayıcı → Obstrüktif\n4. Dağılım → Nörojenik + Anafilaktik + Septik"
+  },
+  {
+    "id": 58,
+    "category": "Şok & Göğüs",
+    "icon": "❤️‍🩹",
+    "color": "#8E44AD",
+    "front": "Şok belirti ve bulguları?",
+    "back": "• Hızlı-zayıf nabız\n• Hızlı-yüzeysel solunum\n• Soğuk, soluk, nemli cilt\n• Dudak/tırnak morarmesi\n• Terleme, susuzluk\n• Bilinç azalması, bulantı"
+  },
+  {
+    "id": 59,
+    "category": "Şok & Göğüs",
+    "icon": "❤️‍🩹",
+    "color": "#8E44AD",
+    "front": "Şok risk grubu?",
+    "back": "• Şiddetli dış kanama\n• Çok sayıda uzun kemik kırığı\n• Karın/göğüs yaralanması\n• Ciddi enfeksiyon\n• Ciddi alerjik reaksiyon\n• Kalp krizi bulguları"
+  },
+  {
+    "id": 60,
+    "category": "Şok & Göğüs",
+    "icon": "❤️‍🩹",
+    "color": "#8E44AD",
+    "front": "Şok ilk yardım?",
+    "back": "1. Bilinç kontrol, 112 ara\n2. Sırt üstü, hava yolu aç\n3. Dış kanama → kontrol\n4. Şok pozisyonu\n5. Giysileri gevşet, ört\n6. Yiyecek-içecek VERME\n7. 2-3 dk'da bir kontrol"
+  },
+  {
+    "id": 61,
+    "category": "Şok & Göğüs",
+    "icon": "❤️‍🩹",
+    "color": "#8E44AD",
+    "front": "Kalp krizi belirti ve bulguları?",
+    "back": "• Göğsün orta bölgesinde baskı hissi, sıkışma tarzı ağrı\n• Omuz, sırt, boyun, çene veya kola yansıma\n• Baş dönmesi, terleme, nefes güçlüğü\n• Mide bulantısı, kusma\n\n⚠️ Her göğüs ağrısı kalp krizi değil ama ilk ONU düşün"
+  },
+  {
+    "id": 62,
+    "category": "Şok & Göğüs",
+    "icon": "❤️‍🩹",
+    "color": "#8E44AD",
+    "front": "Göğüs ağrısında ilk yardım?",
+    "back": "1. 112 ara\n2. YARI OTURUR oturt\n3. Dinlen + hareket etme\n4. Giysi gevşet, sakinleştir\n5. Reçeteli ilaç → almasına yardım\n6. Bilinç kaybı → derlenme\n7. Solunum durması → TYD"
+  },
+  {
+    "id": 63,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Baş yaralanması belirtileri?",
+    "back": "• Yara, şişlik, kanama\n• Baş ağrısı/dönmesi, hafıza kaybı\n• Bulantı, kusma\n• Burun/kulaktan kan/sıvı\n• Göz bebeklerinde eşitsizlik\n• Kafatası şekil bozukluğu\n• Kulak arkası/göz morarmesi"
+  },
+  {
+    "id": 64,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Saçlı deri neden tehlikeli?",
+    "back": "• Çok sayıda kan damarı → BOL KANAR\n• Şoka sokabilir\n\n⚠️ Kafatası kırığı riski → aşırı kuvvet UYGULAMA"
+  },
+  {
+    "id": 65,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Kulaktan kan/sıvı gelirse?",
+    "back": "DURDURMA!\n• Temiz bez hafifçe sabitle\n• Mümkünse o tarafa çevir\n(Kafatası kırığı belirtisi)"
+  },
+  {
+    "id": 66,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Baş yaralanmasında dikkat!",
+    "back": "• BOYUN YARALANMASI eşlik edebilir\n• Saplanmış cisim ÇIKARILMAZ\n• Kırık bölgesine BASTIRILMAZ\n• İyileşmiş gibi görünse de ciddi hasar olabilir\n• Sağlık kuruluşuna GİT"
+  },
+  {
+    "id": 67,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Boyun/omurga yaralanması?",
+    "back": "Belirti: Ağrı, duyu kaybı, kuvvet kaybı, uyuşma\n\n• HARİKET ETTİRME\n• Baş-boyun SABİT tut\n• Bilinç kapalı → baş-boyun-omurga hizasıyla derlenme"
+  },
+  {
+    "id": 68,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Göğüs yaralanmaları neden ciddi?",
+    "back": "• Akciğer, kalp, kan damarı hasarı\n• Akciğer SÖNMESİ riski\n• Nefes darlığı → ölüm\n\nAçık yaradan: hava sesi + kabarcık + kan"
+  },
+  {
+    "id": 69,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Açık göğüs yaralanması ilk yardım?",
+    "back": "• Yarı oturur, yaralı tarafa eğik\n• Temiz bezle kapat VEYA açık bırak\n• Solunum kötüleşirse → pansuman gevşet\n• Saplanmış cisim → ÇIKARMA, simit sargıyla sabitle"
+  },
+  {
+    "id": 70,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Kapalı göğüs yaralanması ilk yardım?",
+    "back": "• Yarı oturur, yaralı tarafa eğik\n• Solunum izle\n• Bilinç kapanır + nefes → yaralı tarafına derlenme\n• Solunum durursa → TYD"
+  },
+  {
+    "id": 71,
+    "category": "Boğulmalar",
+    "icon": "🌊",
+    "color": "#2980B9",
+    "front": "Boğulma tanımı ve süreçleri?",
+    "back": "Su/sıvıya dalma → solunum bozukluğu\n\n• Sudan kurtulmuş: Bulgu yok → boğulma değil\n• Ölümcül olmayan: Kurtarılır\n• Ölümcül: Ölüm gerçekleşir"
+  },
+  {
+    "id": 72,
+    "category": "Boğulmalar",
+    "icon": "🌊",
+    "color": "#2980B9",
+    "front": "Boğulma risk faktörleri?",
+    "back": "Risk: 14 yaş altı, riskli davranış, güvenlik eksikliği, alkol, hastalıklar\n\nYetişkin: Bayılma, travma, sara, kas krampı\nÇocuk: Kova, tuvalet, küvete düşme"
+  },
+  {
+    "id": 73,
+    "category": "Boğulmalar",
+    "icon": "🌊",
+    "color": "#2980B9",
+    "front": "Boğulmanın vücuttaki etkisi?",
+    "back": "• Beyin 4-6 dk'da hasar, kalp 30 dk\n• Soluk borusu kasılır → su YUTULUR\n• %60'ı KUSAR → akciğere kaçma riski\n\nHızlı TYD → kalıcı hasarı ÖNLER"
+  },
+  {
+    "id": 74,
+    "category": "Boğulmalar",
+    "icon": "🌊",
+    "color": "#2980B9",
+    "front": "Boğulma belirtileri?",
+    "back": "• Ağız/burundan köpük\n• Nefes güçlüğü / gürültülü nefes\n• Solunum/kalp durması\n• Bilinç değişikliği\n• Soğuk, soluk cilt\n• Uç kısımlarda morarma"
+  },
+  {
+    "id": 75,
+    "category": "Boğulmalar",
+    "icon": "🌊",
+    "color": "#2980B9",
+    "front": "Sudan çıkarma kuralları?",
+    "back": "• Mümkünse SUYA GİRMEDEN\n• İp, kürek, tahta uzat\n• KENDİ güvenliğini koru\n• Sığ suya dalma → omurga koruma\n• Kalp krizi → hızla çıkar, TYD"
+  },
+  {
+    "id": 76,
+    "category": "Boğulmalar",
+    "icon": "🌊",
+    "color": "#2980B9",
+    "front": "Sudan çıkarıldıktan sonra?",
+    "back": "NEFES ALIYORSA:\n→ Derlenme + sıcak tut + gözlemle\n\nNEFES ALMIYORSA:\n→ Sırt üstü → TYD başla"
+  },
+  {
+    "id": 77,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "Kırık tanımı ve 2 tipi?",
+    "back": "Kemikte kırılma veya çatlama\n\nKAPALI: Cilt sağlam (iç hasar olabilir)\nAÇIK: Cilt bozuk, kemik görünür → ENFEKSİYON riski"
+  },
+  {
+    "id": 78,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "Kırık belirti ve bulguları?",
+    "back": "• Ağrı (hareketle artar)\n• Hassasiyet (sert bastırma!)\n• Çıtırtı sesi (ARAMA!)\n• Şekil bozukluğu, şişme, morarma\n• Kısalma, hareket kaybı\n• Uyluk/leğen kırığı → şok belirtileri"
+  },
+  {
+    "id": 79,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "Kırık ilk yardım?",
+    "back": "• 112 ara, sakinleştir\n• Hareket ettirme, atel ile sabitle\n• Üstü ve altındaki eklemleri destekle\n• Dolaşım kontrol\n• Yiyecek-içecek VERME\n• Kanama → doğrudan bası"
+  },
+  {
+    "id": 80,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "Kırıkta kritik uyarılar?",
+    "back": "⚠️ Emin olunmazsa → KIRIK KABUL ET\n⚠️ Şekil bozukluğu DÜZELTİLMEZ\n⚠️ Şüpheli yere sert BASTIRMA\n⚠️ Çıtırtı sesi ARAMA"
+  },
+  {
+    "id": 81,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "Çıkık nedir ve ilk yardım?",
+    "back": "Eklem yüzeylerinin tamamen ayrılması\n\n• HARİKET ETTİRME, yerine OTURTMA\n• Beze sarılı buz (max 20 dk)\n• Omurga çıkığı → omurilik hasarı → felç\n• Şüphede → kırık kabul et"
+  },
+  {
+    "id": 82,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "Zorlanma vs Burkulma?",
+    "back": "ZORLANMA: KAS liflerinin yaralanması\nBURKULMA: EKLEM BAĞLARININ yaralanması\n→ Ayak bileği en yaygın\n→ Şiddetli → kırık/çıkığa neden olabilir"
+  },
+  {
+    "id": 83,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Hayvan ısırığı — 2 sorun?",
+    "back": "1. Doku yaralanması\n2. Enfeksiyon (tetanoz, kuduz)\n\n⚠️ Kuduz → tedavisiz ÖLDÜRÜCÜ\n⚠️ Aşısız hayvan → 10 gün gözetim"
+  },
+  {
+    "id": 84,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Hayvan ısırığı ilk yardım?",
+    "back": "1. Eldiven giy\n2. Akan su altında sabunla iyice yıka (10-15 dk)\n3. Kanama → doğrudan bası\n4. Temiz bezle ört\n5. Sağlık kuruluşu (kuduz + tetanoz)\n\n❌ Ot, biber, yağ, benzin DÖKME"
+  },
+  {
+    "id": 85,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Yılan ısırığında ilk yardım?",
+    "back": "✅ Sakinleştir, hareket ettirme\n✅ Takıları çıkar, bezle ört\n✅ 112 ara, yanında kal\n\n❌ Buz ❌ Turnike ❌ Emme/kesme\n\n⚠️ Tüm yılanlara ZEHİRLİ gibi davran"
+  },
+  {
+    "id": 86,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Kene — hastalıklar ve çıkarma?",
+    "back": "Hastalıklar: KKKA, Lyme, Tularemi\n24 saat üzeri → risk ÇOK YÜKSEK\n\n✅ Cımbızla baştan tut, yukarı çek\n❌ Vazelin, benzin, aseton, kibrit\n❌ Sıkma, ezme, bükme"
+  },
+  {
+    "id": 87,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Denizanası sokması ilk yardım?",
+    "back": "• OVMA, dokunaçları kredi kartıyla kazı\n• DENİZ SUYU ile yıka\n\n❌ TATLI SU (zehir açığa çıkar)\n❌ Basınçlı bandaj"
+  },
+  {
+    "id": 88,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Arı sokması ve alerjik reaksiyon?",
+    "back": "• Ağız/boğaz → HAVA YOLU TIKANIKLIĞI\n• Alerjik → ANAFİLAKTİK ŞOK\n\nSistemik: Döküntü, nefes zorluğu, yutma güçlüğü, yüz şişliği, bayılma"
+  },
+  {
+    "id": 89,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "Zehirlenme yolları (5)?",
+    "back": "1. SİNDİRİM (ağız) → en sık\n2. SOLUNUM (gaz) → CO, klor\n3. ENJEKSİYON → iğne, yılan\n4. CİLT → temizlik ürünleri\n5. GÖZ → sıçrayan kimyasal"
+  },
+  {
+    "id": 90,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "Ağızdan zehirlenme kuralları?",
+    "back": "❌ KUSTURMA\n❌ Yiyecek-içecek VERME\n\n✅ 112 + 114 UZEM ara\n✅ Ne aldığını öğren\n\n⚠️ En sık 5 yaş altı çocuklarda"
+  },
+  {
+    "id": 91,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "Solunum yolu zehirlenmesi?",
+    "back": "CO, lağım gazı, klor, yapıştırıcı\n\n✅ TEMİZ HAVAYA çıkar\n✅ Maske/ıslak bezle koru\n\nBelirtiler: Nefes darlığı, siyanoz, kiraz kırmızısı dudaklar"
+  },
+  {
+    "id": 92,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "Cilt, enjeksiyon, göz zehirlenmesi?",
+    "back": "CİLT: Giysiyi çıkar + 20 dk soğuk su\nENJEKSİYON: İğneyi çıkar\nGÖZ: 10 dk yıka\n\n⚠️ Ağızdan ağıza solunumda zehir BULAŞABİLİR"
+  },
+  {
+    "id": 93,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "Mantar ve ilaç zehirlenmesi?",
+    "back": "MANTAR: Zehirliyi ayırmak İMKÂNSIZ\nPişirmek zehiri YOK ETMEZ\n\nİLAÇ: Reçeteli bile aşırı dozda ZEHİRLER\nKüçük dozlar → karaciğer yetmezliği"
+  },
+  {
+    "id": 94,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "114 UZEM nedir?",
+    "back": "Zehir Danışma Hattı (UZEM)\nTelefon: 114\n\nAlınan maddenin etkileri ve yapılacak müdahale konusunda yönlendirme sağlar"
+  },
+  {
+    "id": 95,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Yanık tanımı ve 3 tipi?",
+    "back": "Cilt/altı dokularda hasar\n\n1. TERMAL (en sık) → sıcak su, alev\n2. KİMYASAL → asit, alkali\n3. ELEKTRİK → voltaj, yıldırım\n\n44°C altı tolere, 60°C üstü hücre ölümü"
+  },
+  {
+    "id": 96,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Yanık ciddiyeti faktörleri?",
+    "back": "• Yanığın derecesi (1-4 arası)\n• Etkilenen alan genişliği ve konumu\n• Mikrop kapma olasılığı\n• Hastanın yaşı\n• Nefes yollarının zarar görüp görmediği\n• Kronik rahatsızlık varlığı"
+  },
+  {
+    "id": 97,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Termal yanık ilk yardım?",
+    "back": "1. Yanma nedenini kaldır\n2. Alev → yerde yuvarla, battaniyeyle ört\n3. En az 20 DK soğuk su\n4. Battaniyeyle ısı kaybını önle\n5. Giysileri kesip çıkar\n6. Streç film ile ört\n7. Takıları çıkar (ödem)\n8. 112 ara"
+  },
+  {
+    "id": 98,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Yanıkta YAPILMAYACAKLAR?",
+    "back": "❌ Kabarcık PATLATMA\n❌ Diş macunu, yoğurt, buz, merhem\n❌ Bandaj/gazlı bez\n\n✅ 24-48 saat yanık uzuvları kalp seviyesinden yüksek tut"
+  },
+  {
+    "id": 99,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Kimyasal yanık farkı ve ilk yardım?",
+    "back": "Madde uzaklaştırılana kadar yanık DERİNLEŞİR!\nEn önemli: TEMAS SÜRESİ\n\n• Toz → fırçala, sonra yıka\n• 10-15 dk soğuk su\n• Alkali → daha uzun yıka\n⚠️ Ambalaj uyarılarını oku"
+  },
+  {
+    "id": 100,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Elektrik yanıkları?",
+    "back": "Giriş + çıkış noktalarında yanık\nİÇ HASAR GÖRÜNMEZ → kalp durması riski\n\nÇocuk: Ev, kablo\nYetişkin: İş yeri"
+  },
+  {
+    "id": 101,
+    "category": "Yabancı Cisim",
+    "icon": "👁️",
+    "color": "#34495E",
+    "front": "Göze yabancı cisim ilk yardım?",
+    "back": "✅ Elleri yıka, OVALAMA\n✅ Burundan → DIŞA suyla yıka\n✅ Gömülü cisim → ÇIKARMA\n\nAlternatif: Üst kapağı alta çek, fincan su, yumuşak peçete"
+  },
+  {
+    "id": 102,
+    "category": "Yabancı Cisim",
+    "icon": "👁️",
+    "color": "#34495E",
+    "front": "Kulağa yabancı cisim?",
+    "back": "• Dışarıda görünüyorsa → ilerletmeden al\n• BÖCEK → kulak üstte, ılık su dök\n• DÜĞME PİL → su DÖKME!\n• Çıkaramıyorsan → sağlık kuruluşu\n\n❌ Daha derine İTME"
+  },
+  {
+    "id": 103,
+    "category": "Yabancı Cisim",
+    "icon": "👁️",
+    "color": "#34495E",
+    "front": "Buruna yabancı cisim?",
+    "back": "• Küçük çocuklar, tek taraflı\n• Ağızdan nefes aldır\n• Sağlık kuruluşuna yönlendir\n\n❌ Cımbız/şiş SOKMA\n⚠️ Pil → yanık, keskin cisim → kesik"
+  },
+  {
+    "id": 104,
+    "category": "Yabancı Cisim",
+    "icon": "👁️",
+    "color": "#34495E",
+    "front": "Yutulan yabancı cisim?",
+    "back": "• Sakinleştir, ne yuttuğunu öğren\n• KUSTURMA\n\nACİL: Pil, sigara, ilaç, zehirli bitki, keskin nesne\nMide ağrısı, kanlı dışkılama → sağlık kuruluşu"
+  },
+  {
+    "id": 105,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Acil durum nedir?",
+    "back": "Ani gelişen, yaşamı tehdit eden veya kalıcı hasar riski taşıyan durum\n\n• Hızlı karar vermeyi gerektirir\n• Mesleki yardım gelene kadar ilk yardım uygulanır\n• Her dakika hayati önem taşıyabilir\n\n⚠️ Olay yerini değerlendirmeden müdahale etme"
+  },
+  {
+    "id": 106,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "112'yi ararken verilecek bilgiler?",
+    "back": "1. KONUM: Adres, sokak, yakın simge\n2. OLAY: Ne oldu? (kaza, yanık, kalp krizi…)\n3. HASTA SAYISI: Kaç kişi etkilendi?\n4. BİLİNÇ DURUMU: Uyanık mı? Yanıt veriyor mu?\n5. YAPILAN MÜDAHALE: TYD uygulandı mı?\n\n⚠️ Operatör kapattığında sen kapat — talimatları dinle"
+  },
+  {
+    "id": 107,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Derlenme (kurtarma) pozisyonu adımları?",
+    "back": "1. Hastayı sırt üstü yatır\n2. Yakın taraf kolunu dik kaldır\n3. Uzak taraf elini yanağının altına koy\n4. Uzak taraf dizini büküp ayağı yere bas\n5. Dizden iterek yana çevir\n6. Baş-boyun-omurgayı hizalı tut\n7. Ağız hafif aşağı → akıntı önlenir\n\n✅ Bilinci kapalı, solunumu olan hastalarda"
+  },
+  {
+    "id": 108,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "İkincil kontrol nedir?",
+    "back": "Birincil kontrol sonrası tüm vücudun sistematik taranması\n\n• Baş→boyun→göğüs→karın→sırt→pelvis→bacaklar→kollar\n• Baş-parmak uçları ile hafifçe baskı\n• Şişlik, ağrı, deformite, yara araştırılır\n• Bilinçli hastada her bölgeyi açıkla\n\n⚠️ Aceleyle atlama — küçük bulgu büyük sorun olabilir"
+  },
+  {
+    "id": 109,
+    "category": "Genel Bilgiler",
+    "icon": "🏥",
+    "color": "#E74C3C",
+    "front": "Hasta hikayesi almada sorulacak sorular?",
+    "back": "S → Şikâyet: Ne şikayetin var?\nA → Alerji: İlaç/besin alerjin var mı?\nM → Medikasyon: Sürekli ilaç kullanıyor musun?\nG → Geçmiş: Kronik hastalık/ameliyat var mı?\nS → Son yemek: En son ne zaman yedin?\nO → Olay: Nasıl oldu, ne kadar önce?\n\n⚠️ Hikaye alırken sakin ve güven verici ol"
+  },
+  {
+    "id": 110,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "Çok kişilik taşıma: Altın Beşik yöntemi?",
+    "back": "2 EL BEŞİĞİ: 2 kişi, 4 el birbirine kenetlenir\n→ Bilinçli, yürüyemeyen hasta\n\n3 EL BEŞİĞİ: 2 kişi, 3 el kenetlenir, 1 el sırt desteği\n→ Bilinçsiz veya sırt desteği gereken hasta\n\n4 EL BEŞİĞİ: 2 kişi, 4 el çapraz kenetlenir\n→ Uzun mesafe taşıma\n\n⚠️ Omurga yaralanması şüphesinde kullanma"
+  },
+  {
+    "id": 111,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "Teskereci yöntemi nedir?",
+    "back": "2 kişilik taşıma yöntemi\n\n• İki kişi karşılıklı durur\n• Biri omuzları, diğeri bacakları tutar\n• Komutla eş zamanlı kaldırılır\n• Dar alanlarda veya kısa mesafede kullanılır\n\n⚠️ Omurga yaralanması şüphesinde kullanma\n⚠️ Baş ve boyun mutlaka desteklenmeli"
+  },
+  {
+    "id": 112,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "Sedye yapımı: battaniye + 2 sopa?",
+    "back": "GEREKLİ: Sağlam 2 sopa + battaniye/gömlek/ceket\n\n1. Battaniyeyi yere yay\n2. Sopaları 1/3 mesafeye yerleştir\n3. Bir tarafı sopanın üzerine katla\n4. Diğer tarafı üstüne katla\n5. Ağırlıkla katlar açılmaz\n\n✅ Sedye olmadığında acil çözüm\n⚠️ Taşımadan önce ağırlıkla test et"
+  },
+  {
+    "id": 113,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "Sedyeye aktarma: Kaşık vs Köprü tekniği?",
+    "back": "KAŞIK TEKNİĞİ (Kütük dönüşü):\n• 3-4 kişi aynı tarafta\n• Komutla birlikte yan çevir, sedyeyi altına it\n• Omurga hizası korunur\n\nKÖPRÜ TEKNİĞİ:\n• 3 kişi hastanın üzerinde köprü kurar\n• Sedyeyi alta sürerler\n• Hasta hiç hareket etmez\n\n⚠️ Her iki yöntemde de boyun sabit tutulmalı"
+  },
+  {
+    "id": 114,
+    "category": "Taşıma Teknikleri",
+    "icon": "🚑",
+    "color": "#E67E22",
+    "front": "Merdivende sedye taşıma kuralları?",
+    "back": "YUKARI TAŞIMA:\n• Baş yukarıda, ayaklar aşağıda\n• Önce giden kişi merdiveni tutar\n\nAŞAĞI TAŞIMA:\n• Ayaklar aşağıda, baş yukarıda\n• Hasta merdivene dik pozisyonda\n\n⚠️ En az 4 kişi gerekir\n⚠️ Komutla eş zamanlı hareket\n⚠️ Sedyeyi yatay tutmaya çalış"
+  },
+  {
+    "id": 115,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Solunum desteği: ağızdan ağıza tekniği?",
+    "back": "1. Baş geri-çene yukarı (havayolu aç)\n2. Burun deliklerini sıkıştır\n3. Ağzını tamamen kapat\n4. 1 saniyede nefes ver → göğüs yükselsin\n5. Ağzını çek, göğsün inmesini bekle\n6. 2 kez tekrarla → 30 bası döngüsüne dön\n\n⚠️ Aşırı hızlı/kuvvetli üfleme → mide şişmesi\n⚠️ Göğüs yükselmiyorsa → pozisyon düzelt"
+  },
+  {
+    "id": 116,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Solunum desteği: ağızdan buruna tekniği?",
+    "back": "Ne zaman: Ağız açılamıyorsa, yüz yaralanması, ağızdan ağıza mümkün değilse\n\n1. Baş geri-çene yukarı\n2. Ağzı kapat (başparmakla)\n3. Burnun üzerine ağzını kapat\n4. 1 saniyede nefes ver\n5. Ağzı aralayarak havanın çıkmasına izin ver\n\n✅ Etkinlik ağızdan ağıza ile eşdeğer"
+  },
+  {
+    "id": 117,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Çocuklarda TYD farkları (1 yaş–ergenlik)?",
+    "back": "• Bilinç kontrolü: Omuz yerine TOPUK/BALDIRA dokun\n• Havayolu: Başı daha az geri eğ (nötral-hafif uzatma)\n• Göğüs basısı: 1 veya 2 el, göğsün 1/3'ü (≈5 cm)\n• Hız: 100–120 bası/dk\n• Oran: 30:2 (tek kurtarıcı) / 15:2 (çift kurtarıcı)\n• İlk 5 kurtarma solunumu ver, sonra basıya geç\n\n⚠️ Çocuk solunumu durmuş ama nabzı var → sadece solunum desteği"
+  },
+  {
+    "id": 118,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Çocuklarda göğüs basısı tekniği?",
+    "back": "YER: İman tahtasının alt yarısı\n\n1 EL: Daha küçük çocuklarda, topuk ile bası\n2 EL: Daha büyük çocuklarda, yetişkin gibi\n\nDERİNLİK: Göğüs ön-arka çapının 1/3'ü (≈5 cm)\nHIZ: 100–120 bası/dk\n\n⚠️ Her basıdan sonra göğsün tam geri gelmesini sağla\n⚠️ Basılar arasında el kaldırma"
+  },
+  {
+    "id": 119,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Çocuklarda bası/solunum oranları?",
+    "back": "TEK KURTARICI: 30 bası → 2 solunum\n\nÇİFT KURTARICI: 15 bası → 2 solunum\n(İki kurtarıcı varsa bu oran tercih edilir)\n\nNEDEN FARK: İki kişide daha sık hava yolu açılabilir, kalp debisi daha iyi korunur\n\n⚠️ Oranı karıştırırsan → en kötü ihtimalle 30:2 devam et"
+  },
+  {
+    "id": 120,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Bebeklerde TYD farkları (0–1 yaş)?",
+    "back": "• Bilinç kontrolü: Ayak tabanına hafif vur\n• Havayolu: Başı çok az geri eğ (nötral pozisyon)\n• Solunum: Ağızdan ağız+buruna aynı anda\n• Göğüs basısı: 2 baş parmak (çift kurtarıcı) veya 2 parmak (tek kurtarıcı)\n• Derinlik: ≈4 cm (göğsün 1/3'ü)\n• Oran: 30:2 (tek) / 15:2 (çift)\n• İlk 5 kurtarma solunumu"
+  },
+  {
+    "id": 121,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Bebeklerde göğüs basısı tekniği?",
+    "back": "2 PARMAK TEKNİĞİ (tek kurtarıcı):\n• İşaret + orta parmak, iman tahtasının hemen altı\n• Dikey aşağı bas\n\n2 BAŞ PARMAK TEKNİĞİ (çift kurtarıcı):\n• Her iki baş parmak iman tahtasında\n• Eller gövdeyi sarar\n• Daha etkili perfüzyon sağlar\n\nDERİNLİK: ≈4 cm\nHIZ: 100–120 bası/dk"
+  },
+  {
+    "id": 122,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Bebeklerde solunum desteği (ağızdan ağız+buruna)?",
+    "back": "• Bebeğin başını nötral pozisyona getir\n• Ağzını hem ağza hem buruna tam kapat\n• Çok küçük nefesler ver (yanak genişliği kadar)\n• 1 saniyede ver, göğsün yükseldiğini gözlemle\n• Fazla hava verme → akciğer aşırı şişmesi riski\n\n⚠️ Bebek küçük olduğu için minimal hava yeterli\n⚠️ Göğüs yükselmiyorsa baş pozisyonunu düzelt"
+  },
+  {
+    "id": 123,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Çocuk/bebek OED ped seçimi?",
+    "back": "1–8 YAŞ → ÇOCUK pedi (azaltılmış enerji)\n8 YAŞ ÜSTÜ → YETİŞKİN pedi\n\nÇOCUK PEDİ YOKSA:\n→ Yetişkin pedi kullanılabilir\n→ 1 ped göğse, 1 ped sırta (ön-arka / anterior-posterior)\n→ Pedler birbirine değmemeli\n\n⚠️ 1 yaş altı bebeklerde OED kullanımı tartışmalı — mümkünse sadece TYD"
+  },
+  {
+    "id": 124,
+    "category": "TYD & OED",
+    "icon": "⚡",
+    "color": "#2ECC71",
+    "front": "Yenidoğan/süt çocuğu/çocuk/ergen yaş tanımları?",
+    "back": "YENİDOĞAN: 0–28 gün\nSÜT ÇOCUĞU (Bebek): 1 ay – 1 yaş\nÇOCUK: 1 yaş – ergenlik başlangıcı\nERGEN: Ergenlik – 18 yaş\n\nTYD'de kritik sınırlar:\n• 0–1 yaş → bebek protokolü\n• 1 yaş – ergenlik → çocuk protokolü\n• Ergenlik sonrası → yetişkin protokolü"
+  },
+  {
+    "id": 125,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Bebeklerde hava yolu tıkanıklığı risk faktörleri?",
+    "back": "• 0–1 yaş döneminde en sık görülür\n• Hava yolu çok küçük ve dar\n• Refleksler henüz tam gelişmemiş\n\nRiskler:\n• Küçük oyuncaklar, bozuk para\n• Yuvarlak/sert yiyecekler (üzüm, fıstık)\n• Balonlar, düğmeler\n• Yanlış beslenme pozisyonu\n\n⚠️ Tıkanıklık sessizce gelişebilir — sürekli gözlem şart"
+  },
+  {
+    "id": 126,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Bebeklerde tam tıkanıklık: 5 sırt vurusu tekniği?",
+    "back": "1. Bebeği yüzüstü tut, baş vücuttan aşağıda\n2. Ön kol üzerinde destek sağla\n3. Topuk kısmıyla 2 kürek kemiği arası\n4. Orta güçte 5 vuruş yap\n5. Ardından bebeği çevir → 5 göğüs basısını kontrol et\n\n✅ Her vuruştan sonra ağzı kontrol et\n❌ Sert/fırlatıcı vuruş yapma\n⚠️ Bebeğin baş seviyesi daima gövdeden aşağıda olmalı"
+  },
+  {
+    "id": 127,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Bebeklerde tam tıkanıklık: 5 göğüs basısı tekniği?",
+    "back": "1. Bebeği sırt üstü çevir, başı aşağıda tut\n2. 2 parmakla iman tahtasının hemen altına bas\n3. 5 kez basınçlı bası yap (TYD basısından daha yavaş)\n4. Her basıdan sonra ağzı kontrol et\n5. Cisim görünürse parmak süpürme ile çıkar\n\n⚠️ Karın basısı uygulanmaz (karaciğer/dalak hasarı riski)\n⚠️ 5 sırt vurusu + 5 göğüs basısı dönüşümlü sürdür"
+  },
+  {
+    "id": 128,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Bebeklerde karın basısı (Heimlich) UYGULANMAZ — neden?",
+    "back": "❌ Karaciğer hasarı riski (bebekte karaciğer orantısal olarak büyük ve korumasız)\n❌ Dalak yaralanması\n❌ İç organ zararı\n\nYerine:\n✅ 5 sırt vurusu (yüzüstü, baş aşağıda)\n✅ 5 göğüs basısı (sırt üstü, 2 parmak)\n\n⚠️ 1 yaş üstünde karın basısı uygulanabilir"
+  },
+  {
+    "id": 129,
+    "category": "Hava Yolu",
+    "icon": "💨",
+    "color": "#3498DB",
+    "front": "Tıkanıklık sonrası: neden hastaneye gidilmeli?",
+    "back": "Cisim başarıyla çıkarılsa dahi:\n• İç hasar oluşmuş olabilir (mukoza yırtığı)\n• Küçük parça geride kalmış olabilir\n• Göğüs basıları kırığa neden olmuş olabilir\n• Solunum yolunda şişlik/inflamasyon gelişebilir\n\n✅ Tüm tıkanıklık vakalarında sağlık kontrolü\n✅ Solunum sesi değişikliği, öksürük → acile git\n⚠️ 'İyi görünüyor' = 'sağlıklı' değil"
+  },
+  {
+    "id": 130,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Sara (epilepsi) nöbeti belirtileri?",
+    "back": "ÖNCE: Ani duraklama, garip his, koku/görme değişikliği (aura)\n\nNÖBET SIRASINDA:\n• Bilinç kaybı, kasılma, titreme\n• Göz yukarı kayan, ağızdan köpük\n• Dil ısırma, idrar/dışkı kaçırma\n• Yüzde morarma\n\nSONRA: Derin uyku, bilinç bulanıklığı, baş ağrısı, kas ağrısı (post-iktal dönem)\n\n⚠️ 5 dk+ süren nöbet → status epilepticus → acil"
+  },
+  {
+    "id": 131,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Sara nöbetinde ilk yardım?",
+    "back": "✅ Sakin ol, çevreyi güvenli hale getir\n✅ Etraftan sert/keskin eşyaları kaldır\n✅ Hastanın altına yumuşak bir şey koy\n✅ Nöbet bitince derlenme pozisyonu ver\n✅ Solunum kontrolü yap\n✅ Nöbet süresini not et\n✅ 112 ara (5 dk+ veya ilk nöbetse)\n\n⚠️ Nöbet bittiğinde çoğu hasta kendiliğinden iyileşir"
+  },
+  {
+    "id": 132,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Sara nöbetinde YAPILMAYACAKLAR?",
+    "back": "❌ Hareketi ENGELLEME (kol/bacak tutma)\n❌ Ağzına herhangi bir şey SOKMA (kaşık, parmak)\n❌ Su/ilaç VERME (kasılma sırasında)\n❌ Yalnız BIRAKMA\n❌ Ağzını açmaya ÇALIŞMA (dil koruma amacıyla)\n\n⚠️ 'Dil yutma' diye bir şey olmaz — ağzına cisim sokma\n⚠️ Kasılma sırasında tutmak kırığa neden olabilir"
+  },
+  {
+    "id": 133,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Diyabet — hipoglisemi (düşük şeker) belirtileri ve ilk yardım?",
+    "back": "BELİRTİLER (kan şekeri <70 mg/dL):\n• Titreme, terleme, çarpıntı\n• Baş dönmesi, baş ağrısı\n• Solukluk, açlık hissi\n• Bilinç bulanıklığı, sinirlilik\n\nİLK YARDIM (bilinçliyse):\n✅ 15 g hızlı karbonhidrat: 3-4 şeker, 150 mL meyve suyu\n✅ 15 dk bekle, tekrar kontrol et\n✅ İyileşmezse → 112\n\n❌ Bilinçsizse ağızdan bir şey verme"
+  },
+  {
+    "id": 134,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Diyabet — hiperglisemi (yüksek şeker) belirtileri?",
+    "back": "BELİRTİLER (kan şekeri >200 mg/dL):\n• Aşırı susuzluk (polidipsi)\n• Sık idrara çıkma (poliüri)\n• Aşırı açlık\n• Yorgunluk, bulanık görme\n• Meyvemsi/aseton kokusu (ağızdan)\n• Yavaş gelişen bilinç bulanıklığı\n\nİLK YARDIM:\n✅ 112 ara\n✅ Sakinleştir, hareket ettirme\n❌ Şeker/tatlı VERME\n\n⚠️ Hipoglisemiyle karıştırma — eminsen şeker ver, değilsen verme"
+  },
+  {
+    "id": 135,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Ateşli havale nedir?",
+    "back": "6 ay – 6 yaş arası çocuklarda ateşe bağlı konvülsiyon\n\nÖZELLİKLER:\n• Ateş 38°C ve üzerinde başlar\n• Genellikle 1-3 dk sürer, 15 dk'yı aşmaz\n• Çoğunlukla beyin hasarı bırakmaz\n• Tekrarlayabilir\n\n⚠️ Ailede epilepsi öyküsü riski artırır\n⚠️ İlk ateşli havale genellikle ebeveynler için çok korkutucu"
+  },
+  {
+    "id": 136,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Ateşli havalede ilk yardım?",
+    "back": "✅ Sakin ol, çocuğu güvenli yere al\n✅ Çevresini temizle\n✅ Yüzüstü yatır → gıda/sıvı aspirasyonunu önler\n✅ Ateşi düşür: soğuk-ılık su ile sil, giysini çıkar\n✅ Hava yolunu aç, solunumu izle\n✅ Nöbet süresi 5+ dk → 112 ara\n\n❌ Ağzına cisim sokma\n❌ Sarıp sarmalama\n❌ Soğuk suya koyma"
+  },
+  {
+    "id": 137,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Anafilaksi (ciddi alerjik reaksiyon) belirtileri?",
+    "back": "DERİ: Kaşıntı, kızarıklık, ürtiker, şişlik\nSOLUNUM: Hırıltı, nefes darlığı, boğazda sıkışma hissi\nSİNDİRİM: Bulantı, kusma, karın ağrısı\nDOLAŞIM: Nabız zayıflaması, tansiyon düşüşü, baş dönmesi\nGENEL: Bilinç bulanıklığı, panik, solgunluk\n\n⚠️ Belirtiler dakikalar içinde gelişir\n⚠️ Tetikleyici: arı sokması, fıstık, ilaç, lateks"
+  },
+  {
+    "id": 138,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Anafilakside ilk yardım ve epinefrin oto-enjektör?",
+    "back": "✅ 112 ara\n✅ Tetikleyiciyi kaldır (arı iğnesi, ilaç)\n✅ Şok pozisyonu (bacaklar yukarıda)\n✅ Nefes darlığı varsa → yarı oturur\n\nEPİNEFRİN OTO-ENJEKTÖR (EpiPen):\n→ Dış yan uyluğa (giysi üzerinden de olur)\n→ 10 saniye basılı tut\n→ 5-15 dk'da etkisi başlar\n→ Etkisi geçerse 2. doz uygulanabilir\n\n⚠️ Epinefrin kesin tedavi değil — hastane şart"
+  },
+  {
+    "id": 139,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Astım acili — belirtiler ve ilk yardım?",
+    "back": "BELİRTİLER:\n• Hışıltılı nefes (wheezing)\n• Nefes darlığı, göğüste sıkışma hissi\n• Öksürük (özellikle gece)\n• Konuşmakta güçlük\n• Dudak/tırnak morluğu (şiddetli)\n\nİLK YARDIM:\n✅ Oturtur, öne eğik pozisyon (nefes alımı kolaylaşır)\n✅ Tetikleyiciyi uzaklaştır\n✅ Kendi inhaler varsa kullanmasına yardım et\n✅ Düzelmiyorsa → 112\n\n❌ Yatırma, panikletme"
+  },
+  {
+    "id": 140,
+    "category": "Bilinç",
+    "icon": "🧠",
+    "color": "#1ABC9C",
+    "front": "Hiperventilasyon — belirtiler ve ilk yardım?",
+    "back": "NEDİR: Anksiyete/panik nedeniyle aşırı hızlı nefes → CO₂ düşüşü\n\nBELİRTİLER:\n• Hızlı-yüzeysel nefes\n• El/ayak/ağız çevresinde uyuşma\n• Baş dönmesi, çarpıntı\n• Ellerde kasılma hissi\n• Göğüs ağrısı, bayılma hissi\n\nİLK YARDIM:\n✅ Sakin tut, rahatlatıcı konuş\n✅ Yavaş-derin nefes almayı göster\n✅ Dudaklarla büzüşük nefes egzersizi\n\n❌ Poşete solutma — artık önerilmiyor"
+  },
+  {
+    "id": 141,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Burun kanaması ilk yardım?",
+    "back": "✅ Oturtur, hafifçe öne eğ (kan yutmasın)\n✅ Burnun yumuşak kısmını (iki tarafı) 10 dk sürekli sıkıştır\n✅ Soğuk kompres — ense/burun köküne\n✅ 10 dk sonra kontrol et\n✅ Durmazsa → sağlık kuruluşu\n\n❌ Başı arkaya eğme (kan yutma/kusma riski)\n❌ Burunu temizleme (pıhtıyı bozar)\n❌ Burna kağıt tıkama"
+  },
+  {
+    "id": 142,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Burun kanamasında YAPILMAYACAKLAR?",
+    "back": "❌ Başı arkaya yatırma → kan yutulur → bulantı, kusma\n❌ Burnu temizleme/silme → pıhtı bozulur, tekrar kanar\n❌ Boynu sıkıştırma\n❌ Burna kağıt, pamuk tıkma\n❌ Sık sık sıkıp bırakma\n\n⚠️ Kan yutulursa: bulantı, dışkıda kan görülebilir\n⚠️ Hipertansiyon/ince kan ilaçlarında → sağlık kontrolü"
+  },
+  {
+    "id": 143,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Diş kanaması/kopması ilk yardım?",
+    "back": "KANAMA:\n✅ Temiz bez ile ısırarak bası uygula\n✅ Soğuk kompres (dışarıdan)\n\nDİŞ KOPMASI:\n✅ Dişi kökünden tutma — kron kısmından tut\n✅ Hafifçe temiz suyla yıka (ovma)\n✅ SÜT içine koy (en ideal saklama) → 30–60 dk\n✅ Süt yoksa: tuzlu su veya dişin yanağa tutulması\n✅ Derhal diş hekimine git\n\n⚠️ Süt dışında su, kuru ortam → diş ölür\n⚠️ Süt dişi yerine takılmaz"
+  },
+  {
+    "id": 144,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Ciddi kanama kriterleri?",
+    "back": "Aşağıdakilerden biri → CİDDİ KABUL ET:\n\n• 10 dk'dan uzun süren, durdurulamayan kanama\n• Fışkırır tarzda atar damar kanaması\n• 1 litre ve üzeri tahmini kan kaybı\n• Bilinç değişikliği eşlik ediyorsa\n• Vücut açıklıklarından (ağız, burun, kulak, idrar, dışkı) kanama\n\n⚠️ Ciddi kanamada turnike gerekebilir\n⚠️ Şok bulguları için hasta izlenmeli"
+  },
+  {
+    "id": 145,
+    "category": "Kanamalar",
+    "icon": "🩸",
+    "color": "#C0392B",
+    "front": "Uzuv kopmasında altın süre?",
+    "back": "SICAK İSKEMİ: Oda sıcaklığında ≈6 saat\nSOĞUK İSKEMİ: Soğukta saklanırsa ≈12–24 saat\n\nUZUV SAKLAMA:\n✅ Temiz bezle sar\n✅ Sızdırmaz poşete koy\n✅ Soğuk su dolu kaba yerleştir (buz-su karışımı)\n❌ Doğrudan buz temas ettirme → doku hasarı\n❌ Kapalı poşeti suya batırma (su girerse enfeksiyon)\n\n⚠️ Parmak, kulak, burun kopmaları dahil — her parçayı sakla"
+  },
+  {
+    "id": 146,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Karın yaralanması — organlar dışarı çıkmışsa (eviserasyon)?",
+    "back": "EVİSERASYON: Karın organlarının dışarı çıkması\n\n✅ Hemen 112 ara\n✅ Sırt üstü yatır, dizlerini hafif büktür\n✅ Islak/temiz bezle organların üzerini ört (kuruma önlenir)\n✅ Bezi nemli tut\n\n❌ Organları GERİ İTME\n❌ Kuru bandaj/bez koyma (kurular, yapışır)\n❌ Hastayı ayağa kaldırma\n\n⚠️ Organlar kurumasın — bu en kritik nokta"
+  },
+  {
+    "id": 147,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Karın yaralanması genel ilk yardım?",
+    "back": "• Sırt üstü yatır, dizleri büktür (karın kasları gevşer)\n• Hava yolunu aç, solunum izle\n• Yara varsa temiz bezle ört\n• Saplanmış cisim → ÇIKARMA, simit sargıyla sabitle\n• 112 ara\n\nBULGULAR:\n• Karın ağrısı/sertliği/şişliği\n• Bulantı, kusma\n• Kanın makattan gelmesi\n\n❌ Yiyecek/içecek verme\n❌ Ağrı kesici verme (tanıyı güçleştirir)"
+  },
+  {
+    "id": 148,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Ezilme (crush) yaralanması nedir?",
+    "back": "Vücudun bir kısmının ağır ağırlık altında 15 dk veya daha uzun süre sıkışması\n\nÖRNEKLER:\n• Deprem enkazı\n• İş kazaları (forklift, vinç)\n• Trafik kazaları\n\nÖZELLİK:\n• Kas dokusu parçalanır → miyoglobin salınır\n• Serbest bırakıldığında zehirli maddeler dolaşıma karışır\n• Böbrek yetmezliği riski\n\n⚠️ Serbest bırakıldıktan sonra hasta aniden kötüleşebilir"
+  },
+  {
+    "id": 149,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Ezilme sendromu ve böbrek yetmezliği riski?",
+    "back": "EZİLME SENDROMU (Crush Syndrome):\nMiyoglobin (kas proteini) böbrekleri tıkar\n\nBELİRTİLER:\n• Serbest bırakıldıktan saatler sonra\n• Koyu/kırmızı-kahve renkli idrar\n• Hipotermi, hipotansiyon\n• Bilinç değişikliği\n\nİLK YARDIM:\n✅ 112'yi önceden bilgilendir (sıkışma süresi bildir)\n✅ Baskının yavaşça kaldırılması tercih edilir\n✅ Hastayı yavaş hareket ettir\n✅ Sıvı replasmanı (hastane)\n\n⚠️ 4 saati aşan sıkışmalar kritik"
+  },
+  {
+    "id": 150,
+    "category": "Yaralanmalar",
+    "icon": "🤕",
+    "color": "#D35400",
+    "front": "Göğüs yaralanmasında 3 kenardan yapıştırma tekniği?",
+    "back": "AÇIK PNÖMOTORAKS (göğüse hava girişi) → emici yara\n\nTEKNİK:\n• Steril/temiz plastik/folyo ile yarayı kapat\n• SADECE 3 KENARINI bantla yapıştır\n• Alt kenar AÇIK bırakılır (valf etkisi)\n→ Nefes verirken hava çıkar\n→ Nefes alırken kapanır, hava girmez\n\n⚠️ 4 kenar kapatılırsa → tansiyon pnömotoraks gelişir\n⚠️ Ticari 'göğüs mührü' aynı işlevi görür"
+  },
+  {
+    "id": 151,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "Atel uygulama kuralları?",
+    "back": "UZUNLUK:\n• Kırık bölgesinin ÜSTÜ ve ALTI eklemleri kapsamalı\n\nDOLGU:\n• Kemik çıkıntıları, döşeme ve yara aralarına pamuk/bez dolgu\n\nSIKILIK KONTROLÜ:\n• Parmak ucu soğukluğu/renk değişikliği/uyuşma → çok sıkı!\n• 2 parmak girebiliyorsa → uygun sıkılık\n\nDOLAŞIM:\n• Uygulamadan önce ve sonra nabız + renk + duyu kontrol et\n\n⚠️ Atel kırığı düzeltemez, sadece sabitler"
+  },
+  {
+    "id": 152,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "Açık kırık ilk yardım farkları?",
+    "back": "KAPALI KIRIKTAKI TEK FARKLAR:\n\n✅ Önce kanamanın kontrolü\n→ Temiz bezle hafif bası (kemiğe değmeden)\n\n✅ Temiz örtü ile yara kapatılır\n→ Enfeksiyon riski azaltılır\n\n✅ Bası bandajı ile kanamayı kontrol et\n\n❌ Dışarıda görünen kemiği GERİ İTME\n❌ Kemiğe doğrudan BASTIRILMAZ\n❌ Kemiği YIKANMALİ diye temizleme\n\n⚠️ Açık kırık = enfeksiyon + kanama riski"
+  },
+  {
+    "id": 153,
+    "category": "Kırık & Çıkık",
+    "icon": "🦴",
+    "color": "#16A085",
+    "front": "RICE protokolü nedir?",
+    "back": "R → REST (Dinlenme): Yaralı bölgeyi kullanma\nI → ICE (Buz): Beze sarılı buz, 20 dk, 2 saatte bir\nC → COMPRESSION (Baskı): Elastik bandajla sarma (parmak uçları açık)\nE → ELEVATION (Yukarı kaldırma): Kalp seviyesinden yukarıda tut\n\nNE ZAMAN: Burkulma, zorlanma, hafif kırık şüphesi\n\n⚠️ Buz doğrudan cilde değmemeli\n⚠️ 48 saat sonra ısı uygulanabilir (kan akımı artırır)"
+  },
+  {
+    "id": 154,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Akrep sokması ilk yardım?",
+    "back": "BELİRTİLER:\n• Şiddetli yanma/ağrı\n• Şişme, kızarıklık\n• Uyuşma, karıncalanma\n• Terleme, bulantı, kusma\n• Şiddetli → kasılma, solunum güçlüğü\n\nİLK YARDIM:\n✅ Sakinleştir, hareketi kısıtla\n✅ Sokma bölgesini sabun-su ile yıka\n✅ Soğuk kompres (sarılı buz, 20 dk)\n✅ 112 ara, panzehir için hastaneye git\n\n❌ Emme/kesme/turnike\n⚠️ Çocuklar + yaşlılar daha savunmasız"
+  },
+  {
+    "id": 155,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "İnsan ısırığı — enfeksiyon/bulaş riski ve ilk yardım?",
+    "back": "RİSKLER:\n• Derin enfeksiyon (Staphylococcus, Streptococcus)\n• Hepatit B/C bulaş riski\n• HIV bulaş riski (çok düşük ama var)\n• Tetanoz\n\nİLK YARDIM:\n✅ Sabun + bol su ile en az 5 dk yıka\n✅ Kanama → doğrudan bası\n✅ Temiz bezle ört\n✅ Sağlık kuruluşuna git (tetanoz + antibiyotik)\n\n❌ Yara ağzını kapatma (enfeksiyon kapanır)\n⚠️ El ısırıkları enfeksiyon riski en yüksek bölge"
+  },
+  {
+    "id": 156,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Arı iğnesi çıkarma: kredi kartıyla kazıma tekniği?",
+    "back": "NEDEN KREDİ KARTI/TIRNAK:\n→ Cımbızla sıkılırsa zehir kesesi patlar → daha fazla zehir girer\n\nTEKNİK:\n✅ Sert/düz nesneyle (kredi kartı, tırnak, bıçak sırtı)\n✅ Deriye paralel tutup kazı hareketi\n✅ İğne keseye dokunmadan çıkar\n✅ Sabun-su ile yıka\n✅ Soğuk kompres\n\n❌ Cımbızla SIKMA/ÇEKME\n⚠️ Alerjik reaksiyon belirtileri → 112"
+  },
+  {
+    "id": 157,
+    "category": "Isırık & Sokma",
+    "icon": "🐍",
+    "color": "#27AE60",
+    "front": "Kene çıkarma sonrası 30 gün takip?",
+    "back": "ÇIKARMA SONRASI:\n✅ Bölgeyi sabun-su ile yıka\n✅ Antiseptik uygula\n✅ Tarihi ve bölgeyi not et (fotoğraf)\n\n30 GÜN İÇİNDE İZLE:\n• Isırık çevresinde yayılan kızarıklık (boğa gözü = Lyme)\n• Ateş, kas ağrısı, yorgunluk\n• Döküntü\n\n→ Bu bulgular varsa HEMEn hekime git\n\nHASTALIKLAR:\n• KKKA: 1–14 gün kuluçka\n• Lyme: 3–30 gün kuluçka\n\n⚠️ Belirtisiz olsa da takip şart"
+  },
+  {
+    "id": 158,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "CO (karbonmonoksit) zehirlenmesi — kaynaklar ve belirtiler?",
+    "back": "KAYNAKLAR:\n• Kapalı alanda benzin/motorin yakıt\n• Kapalı ortamda mangal/soba\n• Doğalgaz/LPG kazaları\n• Araç egzozu\n\nBELİRTİLER:\n• Baş ağrısı, baş dönmesi\n• Bulantı, kusma\n• Dudaklar kiraz kırmızısı renk\n• Bilinç bulanıklığı, uyku hali\n• Şiddetli → bilinç kaybı, ölüm\n\nİLK YARDIM:\n✅ Temiz havaya çıkar (kendin de korun)\n✅ 112 ara\n✅ Solunum yoksa TYD\n\n⚠️ Renksiz, kokusuz → fark edilmez"
+  },
+  {
+    "id": 159,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "Gıda zehirlenmesi belirtileri ve ilk yardım?",
+    "back": "BELİRTİLER (1–72 saat içinde):\n• Bulantı, kusma, ishal\n• Karın krampları\n• Ateş, halsizlik\n• Başta su kaybı bulguları\n\nİLK YARDIM:\n✅ Yiyecek-içeceği kes\n✅ Sık sık az miktarda su iç\n✅ Dinlen\n✅ 24 saat içinde iyileşmezse → sağlık kuruluşu\n\nACİLE GİT:\n• Kan+kusma, kanlı ishal\n• Yüksek ateş (38.5°C+)\n• Bilinç değişikliği\n• Mantar, konserve şüphesi\n\n❌ Antibiyotik kendi başına alma"
+  },
+  {
+    "id": 160,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "Zehirlenmeden korunma (çocuklar için güvenlik)?",
+    "back": "✅ İlaçları çocukların ulaşamayacağı kilitsiz dolaplarda tut\n✅ Temizlik ürünlerini mutfak/banyo altlarından kaldır\n✅ Orijinal ambalajında sakla (boş şişeye koyma)\n✅ Bitki gübresi, zirai ilaçları kilitle\n✅ 114 UZEM numarasını kaydet\n\n⚠️ 5 yaş altı → en riskli grup\n⚠️ Renkli/çekici ambalaj → çocuklara cazip gelir\n⚠️ Tanıdık ambalajlara başka şey koymak tehlikeli"
+  },
+  {
+    "id": 161,
+    "category": "Zehirlenmeler",
+    "icon": "☠️",
+    "color": "#F39C12",
+    "front": "Zehirlenme genel belirtileri?",
+    "back": "GENEL:\n• Bulantı, kusma, karın ağrısı\n• Baş ağrısı, baş dönmesi\n• Bilinç değişikliği\n• Nefes darlığı\n\nCİLT BELİRTİLERİ:\n• Kızarıklık, yanma, döküntü\n• Renk değişikliği (sararma, morarma)\n\nGÖZ:\n• Kızarıklık, gözyaşı, görme bulanıklığı\n\nSPESİFİK:\n• Kiraz kırmızısı dudak → CO\n• Sarılık → karaciğer zehirlenmesi\n• Aşırı terleme → organofosfat (tarım ilacı)\n\n⚠️ Şüphede → 114 UZEM'i ara"
+  },
+  {
+    "id": 162,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Yanık dereceleri: 1. derece (yüzeysel)?",
+    "back": "ETKİLENEN KATMAN: Yalnızca epidermis (en üst tabaka)\n\nBELİRTİLER:\n• Kızarıklık (eritemi)\n• Ağrı (şiddetli)\n• Şişlik (hafif)\n• Kabarcık YOK\n• Cilt kuru\n\nÖRNEK: Güneş yanığı, çok kısa temas\n\nİYİLEŞME: 3–5 gün, iz bırakmaz\n\n✅ Soğuk su (20 dk)\n✅ Nemlendirici krem uygulanabilir\n❌ Buz, yoğurt, diş macunu"
+  },
+  {
+    "id": 163,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Yanık dereceleri: 2. derece (kısmi kalınlık)?",
+    "back": "ETKİLENEN KATMAN: Epidermis + dermis üst tabakası\n\nBELİRTİLER:\n• Kabarcıklar (vezikül)\n• ŞİDDETLİ AĞRI\n• Kızarık, parlak, nemli cilt\n• Şişlik belirgin\n\nÖRNEK: Kaynar su, alev teması\n\nİYİLEŞME: 2–3 hafta, iz bırakabilir\n\n✅ Soğuk su (20 dk)\n✅ Streç film ile ört\n❌ KABARCIKları PATLATMA → enfeksiyon\n\n⚠️ Yüz, el, cinsel bölge, eklem yanıkları → mutlaka hastane"
+  },
+  {
+    "id": 164,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Yanık dereceleri: 3. derece (tam kalınlık)?",
+    "back": "ETKİLENEN KATMAN: Tüm deri katmanları (sinir uçları dahil)\n\nBELİRTİLER:\n• AĞRI YOK (sinirler yandı)\n• Beyaz, siyah veya kahverengi cilt\n• Kuru, deri tabaklı görünüm\n• Kıl folikülleri görünür\n\nÖRNEK: Uzun süreli alev, elektrik yanığı\n\nİYİLEŞME: Kendiliğinden iyileşmez → deri grefti gerekir\n\n⚠️ Ağrı olmaması kurtulunduğu anlamına gelmez\n⚠️ Her zaman hastane"
+  },
+  {
+    "id": 165,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Yanık dereceleri: 4. derece (derin)?",
+    "back": "ETKİLENEN KATMAN: Deri + kas + tendon + kemik\n\nBELİRTİLER:\n• Karbonlaşmış/siyah görünüm\n• Kas ve kemik hasarı görülebilir\n• Kesinlikle ağrı yok\n• Ekstremite kaybı riski\n\nNEDEN: Elektrik çarpması, uzun süreli alev/kor\n\n→ Acil cerrahi müdahale\n→ Ampütasyon gerekebilir\n\n⚠️ Tüm 3. ve 4. derece yanıklar → burns center (yanık merkezi)\n⚠️ Enfeksiyon + sıvı kaybı → ölüm riski"
+  },
+  {
+    "id": 166,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "9'lar kuralı (yanık alanı hesaplama)?",
+    "back": "YETİŞKİNDE (Wallace 9'lar Kuralı):\n• Baş + boyun: %9\n• Göğüs ön: %9\n• Karın ön: %9\n• Sırt üst: %9\n• Sırt alt: %9\n• Her kol: %9\n• Her uyluk: %9\n• Her baldır+ayak: %9\n• Genital bölge: %1\nTOPLAM: %100\n\nÇOCUKTA: Kural farklıdır (baş daha büyük)\nALTERNATİF: Hasta avucu ≈ %1 yanık\n\n⚠️ %15+ yanık → mutlaka hastane"
+  },
+  {
+    "id": 167,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "İnhalasyon yanığı belirtileri ve tehlikeleri?",
+    "back": "NEDİR: Sıcak hava/duman/kimyasal gazın solunması\n\nBELİRTİLER:\n• Boğuk/kısık ses\n• Solunum güçlüğü, hırıltı\n• Burun/kaş tüyleri yanmış\n• Ağız/burun çevresinde is/karartı\n• Öksürük (siyah balgam)\n• Nefes darlığı (saatler içinde kötüleşir)\n\nTEHLİKELER:\n• Havayolu ödemi → tıkanıklık\n• Akciğer hasarı\n• CO zehirlenmesi\n\n⚠️ Başlangıçta minimal belirtili olabilir — 24-48 saatte kötüleşir\n⚠️ Her zaman 112 ve hastane"
+  },
+  {
+    "id": 168,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Donma belirtileri (erken ve ileri evre)?",
+    "back": "ERKEN EVRE (yüzeysel):\n• Cilt soluk, soğuk, sert\n• Uyuşma, karıncalanma\n• Hassasiyet kaybı\n• Cilt rengi: kırmızı → beyaz → gri\n\nİLERİ EVRE (derin donma):\n• Cilt balmumu gibi, mavi-mor\n• Sert, donmuş his (buz gibi)\n• Kabarcık oluşumu (ısınınca)\n• Doku kaybı riski (nekroz)\n\nSIK BÖLGELER: Parmaklar, kulaklar, burun, yanak, ayak parmakları\n\n⚠️ Uyuşma nedeniyle kişi farkında olmayabilir"
+  },
+  {
+    "id": 169,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Donmada ilk yardım?",
+    "back": "✅ Hastayı soğuk ortamdan uzaklaştır\n✅ Islak giysilerini çıkar, kuru giysilerle değiştir\n✅ 37–40°C ılık suyla yavaşça ısıt (bölgeyi)\n✅ Süreyi not et, 112 ara\n✅ Üzerini ört (hipotermi riski)\n✅ Kabarcıkları olduğu gibi bırak\n\n❌ Yürütme/masaj/ovma (doku hasarı)\n❌ Doğrudan ateş, sıcak su, radyatöre temas\n❌ Donmuş bölgeyi kullandırma\n❌ Alkol verme\n\n⚠️ Isıtma başlandıysa dondurulmaz — taşıma sırasında dikkat"
+  },
+  {
+    "id": 170,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Donmada YAPILMAYACAKLAR?",
+    "back": "❌ YÜRÜTME → parmak/ayak dokusunu ezer\n❌ OVMA/MASAJ → doku içi kristaller parçalanır, hasar artar\n❌ DOĞRUDAN ISI KAYNAĞI → ateş, soba, saç kurutma makinesi, sıcak su (deri yanığına yol açar)\n❌ ALKOL verme → damar genişlemesi → daha fazla ısı kaybı\n❌ DONMUŞ BÖLGEYİ KULLANDIRMA\n❌ KABARCIK PATLATMA\n\n⚠️ Uyuşma nedeniyle hasta normal sıcaklığı hissetmez → yanık gelişir"
+  },
+  {
+    "id": 171,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Hipotermi tanımı ve belirtileri?",
+    "back": "TANIM: Vücut ısısının 35°C'nin altına düşmesi\n\nHAFİF (32–35°C):\n• Titreme, soğukluk hissi\n• Kas sertliği, halsizlik\n• Düşünme güçlüğü, uyku hali\n\nORTA (28–32°C):\n• Titreme azalır/durur (kötü işaret)\n• Bilgi işlemede bozulma, konuşma bozukluğu\n• Kalp ritim bozukluğu\n\nŞİDDETLİ (<28°C):\n• Bilinç kaybı\n• Nabız/solunum yavaşlar/durabilir\n• Ölüm riski\n\n⚠️ Titreme durduğunda kötüleşme başlamıştır"
+  },
+  {
+    "id": 172,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Hipotermide ilk yardım?",
+    "back": "✅ Soğuk ortamdan uzaklaştır\n✅ Islak giysilerini çıkar (dikkatlice, titretme)\n✅ Battaniye/kuru kıyafetle sar\n✅ Başı ve boynu ört\n✅ Yatay pozisyonda tut (ani ayağa kaldırma → kalp ritim bozukluğu)\n✅ Bilinçliyse sıcak (ama çok sıcak değil) içecek ver\n✅ 112 ara\n\n⚠️ Tüm hipotermiler hastane gerektirir\n⚠️ 'Soğuk ve ölü görünen hastalar ısınana kadar ölü değildir'"
+  },
+  {
+    "id": 173,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Hipotermide YAPILMAYACAKLAR?",
+    "back": "❌ ALKOL → yanlış sıcaklık hissi, ısı kaybını hızlandırır\n❌ KOLU BACAĞI ISITMA (torso yerine) → soğuk kan kalbe gider\n❌ SİGARA → damar büzülmesi, ısı kaybı\n❌ ANİ AYAĞA KALDIRMA → ortostatik hipotansiyon, kalp ritim bozukluğu\n❌ SERT HAREKET ETTİRME → fibrilasyon riski\n❌ ÇIKAR ÇIKMAZ SICAK BANYOYA KOYMA → ani şok\n\n⚠️ Gövdeyi önce ısıt → sonra uzuvlar"
+  },
+  {
+    "id": 174,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Sıcak yorgunluğu belirtileri ve ilk yardım?",
+    "back": "TANIM: Aşırı sıcak + nem + egzersizde sıvı kaybı\n\nBELİRTİLER:\n• Bol terleme\n• Soluk, nemli cilt\n• Baş dönmesi, halsizlik\n• Bulantı, baş ağrısı\n• Vücut ısısı <40°C\n\nİLK YARDIM:\n✅ Serin yere taşı\n✅ Giysilerini gevşet\n✅ Soğuk kompres (boyun, koltuk altı, kasık)\n✅ Bilinçliyse serin su/elektrolit iç\n✅ Yatay pozisyon + bacaklar yukarıda\n\n⚠️ İyileşmezse → hastane (sıcak çarpmasına dönebilir)"
+  },
+  {
+    "id": 175,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Sıcak çarpması belirtileri (kuru cilt, 40°C+)?",
+    "back": "TANIM: Vücut sıcaklığının 40°C+ olması + termoregülasyon bozukluğu\n\nBELİRTİLER:\n• KUR CİLT (terleme mekanizması bozulmuş)\n• Vücut ısısı 40°C ve üzeri\n• Bilinç değişikliği, ajitasyon, koma\n• Hızlı-kuvvetli nabız\n• Hızlı nefes\n• Baş ağrısı, bulantı\n\nFARK:\n• Sıcak yorgunluğu → terleme VAR\n• Sıcak çarpması → terleme YOK (kuru cilt)\n\n⚠️ Sıcak çarpması hayati tehlike — HEMEN 112"
+  },
+  {
+    "id": 176,
+    "category": "Yanıklar",
+    "icon": "🔥",
+    "color": "#E74C3C",
+    "front": "Sıcak çarpmasında ilk yardım ve korunma?",
+    "back": "İLK YARDIM:\n✅ HEMEN 112 ara\n✅ Serin/gölge yere taşı\n✅ Fazla giysilerini çıkar\n✅ Hızla soğut: ıslak bez, buz paketleri (boyun, koltuk altı, kasık)\n✅ Soğuk su sıçrat, fan kullan\n✅ Bilinçsizse → derlenme pozisyonu\n\nKORUNMA:\n✅ Sıcakta bol su iç\n✅ Serin/havadar ortamda kal\n✅ Açık renkli, hafif kıyafet\n✅ Güneş saatlerinde dışarı çıkma\n\n❌ Alkollü içecek → sıvı kaybını artırır"
+  },
+  {
+    "id": 177,
+    "category": "Yabancı Cisim",
+    "icon": "👁️",
+    "color": "#34495E",
+    "front": "Göze yabancı cisim — belirti ve bulgular?",
+    "back": "BELİRTİLER:\n• Yanma, batma, kaşıntı hissi\n• Aşırı gözyaşı\n• Isığa karşı hassasiyet (fotofobi)\n• Kızarıklık, şişlik\n• Bulanık görme\n• İstem dışı göz kapama\n\nBULGULAR:\n• Gözde görünen yabancı cisim\n• Konjonktival injeksiyon (damar belirginleşmesi)\n• Kornea çizimi (yüzeyde hasar)\n\n⚠️ Metalik cisim → oksitlenme → hızlı müdahale\n⚠️ Kimyasal madde → en az 10-15 dk bol su ile yıka"
+  },
+  {
+    "id": 178,
+    "category": "Yabancı Cisim",
+    "icon": "👁️",
+    "color": "#34495E",
+    "front": "Kulağa yabancı cisim — belirti ve bulgular?",
+    "back": "BELİRTİLER:\n• Kulak dolgunluğu/tıkanıklık hissi\n• İşitme kaybı\n• Ağrı (cismin türüne göre)\n• Uğultu/çınlama\n• Kaşıntı (canlı cisim — böcek)\n• Kulaktan akıntı (uzun süre kalırsa)\n\nCİSİM TÜRLERİ:\n• Oyuncak parçası, boncuk (çocuklar)\n• Böcekler (gece)\n• Pamuk, tıkaç parçaları (yetişkinler)\n• Düğme pil → kimyasal yanık → ACİL\n\n⚠️ Görünmüyorsa çıkarmaya çalışma → daha derine itme riski"
+  },
+  {
+    "id": 179,
+    "category": "Yabancı Cisim",
+    "icon": "👁️",
+    "color": "#34495E",
+    "front": "Buruna yabancı cisim — belirti ve bulgular?",
+    "back": "BELİRTİLER:\n• Tek taraflı burun tıkanıklığı\n• Tek taraflı pis kokulu akıntı (geç belirtisi)\n• Burundan nefes almakta güçlük\n• Kaşıntı, hapşırma\n• Epistaksis (kanama)\n\nÖZELLİKLER:\n• Çocuklarda sık (3–5 yaş)\n• Genellikle ebeveyn tarafından fark edilmez\n• Boncuk, kuru fasulye, oyuncak parçaları\n\nDÜĞME PİL:\n→ 1–2 saatte mukoza hasarı → ACİL\n\n⚠️ Birden fazla cisim olabilir\n⚠️ Cımbız/şiş ile çıkarmaya çalışma — derine iter"
+  }
+]

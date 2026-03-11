@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "icon": "🏥",
+    "title": "Genel İlk Yardım Bilgileri",
+    "color": "#E74C3C",
+    "body": "İlk yardım: Ani hastalık/yaralanmada hayatı korumak, kötüleşmeyi önlemek, iyileşmeye destek olmak amacıyla olay yerinde yapılan müdahale.\n\nİlk yardımcı: Eğitim almış, yetki belgesine sahip kişi. 1 numaralı öncelik: Kendi can güvenliği!\n\nRıza: Bilinçli → kendisinden · 18 yaş altı → ebeveyn/vasi · Bilinci kapalı → rıza alınmış kabul edilir · Reddederse → yakınlarda kal, 112 ara\n\nAcil durum adımları: Olay yeri güvenliği → Hasta değerlendirme (bilinç, solunum, kanama) → 112 → İlk yardım\n\nKritik Sayılar: Uyarı işareti şehir içi 30m · şehir dışı 150m · Acil yardım: 112"
+  },
+  {
+    "id": 2,
+    "icon": "🫀",
+    "title": "Vücut Sistemleri",
+    "color": "#9B59B6",
+    "body": "Dolaşım: Kalp + damarlar (atar/toplar/kılcal) + kan. Kan = vücut ağırlığının %8'i (70 kg = 5-6 lt)\n\nSolunum: Ağız-burun → yutak → akciğerler (ana organ)\n\nSinir: Beyin + omurilik. Sinir hücreleri kendini yenileyemez! Beyin oksijensizliğe 4-6 dk dayanır. En hızlı etkilenen sistem.\n\nKas-İskelet: Kemik, kas, bağ, eklem → şekil + hareket + koruma\nSindirim: Ağız → anüs + karaciğer, pankreas\nBoşaltım: Böbrekler → kanı süzer, sıvı dengesi\nCilt: En büyük organ → koruma, ısı, duyu"
+  },
+  {
+    "id": 3,
+    "icon": "🚑",
+    "title": "Acil Taşıma Teknikleri",
+    "color": "#E67E22",
+    "body": "Temel kurallar: Güçlü kasları kullan · diz-kalça bük · baş düz tut · yavaş adım · ani dönmeden kaçın · en az 6 destek noktası\n\nRentek manevrası: Araç içinden omurga koruyarak çıkarma (yangın/patlama). Emniyet kemeri aç, çene kavra, baş-boyun-omurga hizasıyla çek. Hava yastığını kontrol et!\n\n5 tek kişilik teknik:\n1. Sürükleme → iri/kilolu, dar alan\n2. Kucakta (Önde Beşik) → bilinçli çocuk/zayıf yetişkin\n3. Yan Koltuk → hafif, yürüyebilen\n4. Sırtta (Denk Kayışı)\n5. İtfaiyeci (omuzda)\n\nSorumlu kişi → baş-boynu tutar + komut verir"
+  },
+  {
+    "id": 4,
+    "icon": "⚡",
+    "title": "Temel Yaşam Desteği ve OED",
+    "color": "#2ECC71",
+    "body": "OED: Kalbe şok veren taşınabilir cihaz. Eğitim alan herkes kullanabilir.\n\nZamanın önemi: 3-5 dk → %50-70 sağkalım · Her dk %10-12 düşüş\n\nYaşam zinciri: Erken tanı+112 → Erken göğüs basısı → Erken OED\n\nPed kuralları: Göğüs kuru · kıllıysa tıraş · ilaç bantı çıkar · kalp pili → 2.5 cm uzağa · gebede kullanılabilir\n\nKULLANILMAZ: Islak/metal zemin · yanıcı gaz ortamı\n\nTYD adımları: Güvenlik → 'İyi misiniz?' → 112+OED → Baş geri çene yukarı → Solunum kontrol → Solunum yoksa göğüs basısı (iman tahtası ortası, 5 cm, dk 100-120)\n\nOED sonrası yaşam dönerse: Derlenme poz. · OED kapatılmaz · pedler çıkarılmaz"
+  },
+  {
+    "id": 5,
+    "icon": "💨",
+    "title": "Hava Yolu Tıkanıklığı",
+    "color": "#3498DB",
+    "body": "Kısmi: Konuşabilir, öksürebilir → öksürmeye teşvik et, başka şey yapma, yalnız bırakma\n\nTam: Konuşamaz, öksüremez, morarma → 5 sırt vurusu + 5 karın basısı dönüşümlü (cisim çıkana/bilinç kaybına kadar)\n\nKarın basısı: Göbek-iman tahtası arası, yumruk içe+yukarı çek\n\nHamile/obez: Karın yerine göğüs basısı (20+ hafta)\n\nBilinç kaybı: Yere yatır → TYD başla\n\nÇocuklarda (1 yaş üstü): Yetişkinle aynı uygulama\n\nParmak süpürme: Sadece görünen+katı cisimde, eminsen, tek hamle. Rastgele yapma, arkaya itme!"
+  },
+  {
+    "id": 6,
+    "icon": "🧠",
+    "title": "Bilinç Bozuklukları",
+    "color": "#1ABC9C",
+    "body": "Bilinç: Kendinden ve çevreden haberdar olma\nKoma: Uyandırılamayan, refleksler kaybolmuş durum\n\nUSAY: Uyanık · Sesli uyaran · Ağrılı uyaran · Yanıtsız\n\nNedenler: Kafa yaralanması, inme, ilaç aşırı doz, sıcak çarpması, tansiyon↓, kan şekeri↓, sara, zehirli gaz\n\nBayılma ilk yardım: Sırt üstü yatır, şok pozisyonu, giysi gevşet\n❌ Kolonya koklatma ❌ Yiyecek-içecek ❌ Tokat ❌ Sandalyeye oturtma\n\nİnme → FAST: Face (yüz) · Arm (kol) · Speech (konuşma) · Time (zaman kaybetme!)"
+  },
+  {
+    "id": 7,
+    "icon": "🩸",
+    "title": "Kanamalar",
+    "color": "#C0392B",
+    "body": "3 tip: Atar → fışkırır, açık renk (en ciddi) · Toplar → koyu, yavaş · Kılcal → sızıntı\n\nDış kanama sırası: Doğrudan bası (min 5 dk) → ilk bez kaldırılmaz, üstüne ekle → basınçlı bandaj → turnike (son çare)\n\nTurnike: Tek kemikli bölge (kol/uyluk) · eklem üzerine değil · 5-10 cm genişlik · saat yaz · gevşetme · 'T' yaz\n\nŞok pozisyonu: Sırt üstü, ayaklar 30-60° · ört ama aşırı ısıtma · yiyecek-içecek verme\n\nİç kanama: Dışarı kanama yok ama hayati tehlike! Ağızdan kan → sağ yana çevir · kanlı örnekleri atma\n\nUzuv kopması: Temiz bez → poşet → buz (doğrudan değmesin)"
+  },
+  {
+    "id": 8,
+    "icon": "❤️‍🩹",
+    "title": "Şok ve Göğüs Ağrısı",
+    "color": "#8E44AD",
+    "body": "Şok: Dokulara yeterli oksijen ulaşamaması → hayatı tehdit eder\n\n4 çeşit: Kan/sıvı kaybı (hemorajik, hipovolemik) · Kalp (kardiyojenik) · Tıkayıcı (obstrüktif) · Dağılım (anafilaktik, septik, nörojenik)\n\nBelirtiler: Hızlı-zayıf nabız · soğuk-nemli cilt · morarma · bilinç azalması · terleme · bulantı\n\nKalp krizi: Göğüs ortasında ezici ağrı, omuz/sırt/boyun/çene/kola yayılım, terleme, nefes darlığı\n\nİlk yardım: 112 → yarı oturur oturt → dinlenmesini iste → reçeteli ilacı varsa yardım et → bilinç kaybı → derlenme → solunum durması → TYD"
+  },
+  {
+    "id": 9,
+    "icon": "🤕",
+    "title": "Yaralanmalar",
+    "color": "#D35400",
+    "body": "Baş yaralanması: Yara, baş ağrısı, hafıza kaybı, bulantı, burun/kulaktan kan, göz bebekleri eşitsizliği\n\nSaçlı deri: BOL KANAR (şoka sokabilir) → basıda aşırı kuvvet uygulama (kırık riski)\n\nKulaktan kan/sıvı: DURDURMA! Temiz bez hafifçe koy, o tarafa çevir\n\nBoyun/omurga: Hareket ettirme! Baş-boyun sabit tut\n\nGöğüs yaralanması: Akciğer sönmesi riski · yarı oturur, yaralı tarafa eğik · saplanmış cisim çıkarılmaz → simit sargıyla sabitle\n\nDikkat: Baş yaralanmasına boyun yaralanması eşlik edebilir · iyileşmiş gibi görünse de ciddi beyin hasarı olabilir"
+  },
+  {
+    "id": 10,
+    "icon": "🌊",
+    "title": "Boğulmalar",
+    "color": "#2980B9",
+    "body": "Tanım: Su/sıvıya dalma → solunum bozukluğu\n\nVücuttaki etki: Beyin 4-6 dk, kalp 30 dk dayanır · soluk borusu kasılır, su yutulur · hastaların %60'ı kusar → akciğere kaçma riski\n\nRisk: 14 yaş altı, alkol, riskli davranış, sara, kas krampı\nÇocuklarda: Kova, tuvalet, küvete düşme\n\nSudan çıkarma: Mümkünse suya girmeden! İp/kürek/tahta uzat. Kendi güvenliğini koru. Sığ su → omurga koruma\n\nSonrası: Nefes alıyorsa → derlenme pozisyonu + sıcak tut · Nefes almıyorsa → TYD başla"
+  },
+  {
+    "id": 11,
+    "icon": "🦴",
+    "title": "Kırık, Çıkık, Burkulma",
+    "color": "#16A085",
+    "body": "Kırık: Kemikte kırılma/çatlama\nKapalı: Cilt sağlam · Açık: Cilt bozuk, enfeksiyon riski yüksek\n\nBelirtiler: Ağrı, hassasiyet, çıtırtı (arama!), şekil bozukluğu, şişme, morarma\n\nİlk yardım: Sabitle (atel), hareket ettirme, yiyecek-içecek verme\n⚠️ Emin olunmazsa → kırık kabul et · şekil bozukluğu düzeltilmez\n\nÇıkık: Eklem yüzeylerinin ayrılması · hareket ettirme, yerine oturtma · beze sarılı buz (max 20 dk) · omurga çıkığı → felç riski\n\nZorlanma: Kas lifi yaralanması · Burkulma: Eklem bağları yaralanması (ayak bileği en yaygın) · şiddetli → kırık/çıkığa neden olabilir"
+  },
+  {
+    "id": 12,
+    "icon": "🐍",
+    "title": "Böcek Sokmaları ve Hayvan Isırıkları",
+    "color": "#27AE60",
+    "body": "Hayvan ısırığı: 2 sorun → doku yaralanması + enfeksiyon (kuduz, tetanoz). 10-15 dk su+sabunla yıka. Aşısız hayvan → 10 gün gözetim. Kuduz tedavisiz öldürücü!\n\nYılan: Tüm ısırıklara zehirli gibi davran! Sakinleştir, hareket ettirme. ❌ Buz ❌ turnike ❌ emme/kesme\n\nKene: KKKA, Lyme, Tularemi. 24 saat üzeri → risk çok yüksek. Cımbızla baştan tut, yukarı çek. ❌ Vazelin/benzin/aseton/kibrit\n\nDenizanası: Deniz suyuyla yıka. ❌ Tatlı su ❌ Basınçlı bandaj\n\nArı: Ağız/boğaz → hava yolu tıkanıklığı · alerjik bünyede → anafilaktik şok"
+  },
+  {
+    "id": 13,
+    "icon": "☠️",
+    "title": "Zehirlenmeler",
+    "color": "#F39C12",
+    "body": "5 yol: Sindirim (en sık, çocuklarda) · solunum (CO, klor) · enjeksiyon · cilt · göz\n\nAğızdan: ❌ KUSTURMA ❌ Yiyecek-içecek verme · ✅ 112 + 114 UZEM ara\n\nSolunum yolu: Temiz havaya çıkar, maske/ıslak bezle koru. CO belirtisi: kiraz kırmızısı dudaklar\n\nCilt: 20 dk soğuk su · Göz: 10 dk yıka · Enjeksiyon: İğneyi çıkar\n\nMantar: Zehirliyi ayırmak imkânsız, pişirmek zehiri yok etmez\nİlaç: Reçeteli bile aşırı dozda zehirler, çocuklarda çok yaygın\n\n⚠️ Ağızdan ağıza solunumda zehir bulaşabilir!"
+  },
+  {
+    "id": 14,
+    "icon": "🔥",
+    "title": "Yanık, Soğuk ve Sıcak Acilleri",
+    "color": "#E74C3C",
+    "body": "3 tip: Termal (en sık) · kimyasal · elektrik\n44°C altı tolere · 60°C üstü hücre ölümü\n\nTermal ilk yardım: En az 20 dk soğuk su · giysileri kesip çıkar · streç filmle ört · takıları çıkar · 24-48 saat uzuvları kalp seviyesinden yüksek tut\n\n❌ Kabarcık patlatma ❌ Diş macunu/yoğurt/buz/merhem\n\nKimyasal: Madde uzaklaştırılana kadar yanık derinleşir! En önemli: temas süresi. Toz→fırçala sonra yıka. Alkali→uzun yıka. Ambalaj uyarısını oku!\n\nElektrik: Giriş+çıkış noktalarında yara. İç hasar görünmez → kalp durması riski"
+  },
+  {
+    "id": 15,
+    "icon": "👁️",
+    "title": "Göz, Kulak, Buruna Yabancı Cisim",
+    "color": "#34495E",
+    "body": "Göz: Ovalama! Burundan→dışa doğru temiz suyla yıka. Gömülü cisim çıkarılmaz. Alternatif: üst kapağı alta çek, fincan su, yumuşak peçete\n\nKulak: Böcek → etkilenen kulak üstte, ılık su dök (kulak zarı sağlamsa). Düğme pil → su dökme! Hemen hastane. Emin değilsen dokunma\n\nBurun: Genellikle çocuklar, tek taraflı. Ağızdan nefes aldır, sağlık kuruluşuna yönlendir. ❌ Cımbız/şiş sokma. Pil→yanık riski\n\nYutulan cisim: Kusturma! Pil, ilaç, zehirli bitki, keskin nesne → acil hastane"
+  }
+]
