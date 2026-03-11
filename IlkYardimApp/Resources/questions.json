@@ -52,7 +52,7 @@
   {
     "id": 6,
     "category": "Vücut",
-    "question": "Beyin oksijensizliğe herhangi bir hasarlanma olmadan en fazla kaç dakika dayanabilir?",
+    "question": "Oksijen alamayan beyin dokusu kalıcı hasar görmeden en çok kaç dakika idare edebilir?",
     "optionA": "1-2 dakika",
     "optionB": "4-6 dakika",
     "optionC": "8-10 dakika",
@@ -174,7 +174,7 @@
     "category": "Hava Yolu",
     "question": "Karın basısında yumruk nereye yerleştirilir?",
     "optionA": "Göğüs kemiğinin üzerine",
-    "optionB": "Göbek deliği ile iman tahtasının ucu arasına",
+    "optionB": "Göbek çukuru ile göğüs kemiği alt ucunun arasındaki bölgeye",
     "optionC": "Göbek deliğinin altına",
     "optionD": "Kaburgaların üzerine",
     "correctAnswer": "B"
@@ -232,7 +232,7 @@
   {
     "id": 24,
     "category": "Kanama",
-    "question": "Ortalama 70 kg bir kişinin vücudunda yaklaşık kaç litre kan bulunur?",
+    "question": "Yetişkin bir bireyin dolaşım sisteminde toplam ne kadar kan mevcuttur?",
     "optionA": "2-3 litre",
     "optionB": "3-4 litre",
     "optionC": "5-6 litre",

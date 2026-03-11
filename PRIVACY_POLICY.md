@@ -30,7 +30,7 @@ Uygulama kişisel veri toplamadığından, her yaş grubu için güvenlidir.
 
 ## İletişim
 
-Sorularınız için: kylpcm@gmail.com
+Sorularınız için: kayaalp_cem@hotmail.com
 
 ## Değişiklikler
 
