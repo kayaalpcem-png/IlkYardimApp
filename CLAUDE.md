@@ -36,8 +36,8 @@ SwiftUI app with MVVM-lite pattern. Three tab modules sharing a single `DataMana
 ### Three Modules (Tabs)
 
 1. **SummaryView** — 15 topic cards with swipe (TabView .page), dot indicator, "Okudum" toggle
-2. **FlashcardView** — 104 cards with 3D flip animation, category filter pills, search bar, "Öğrendim" toggle
-3. **QuizView** — 50 multiple choice questions, correct/wrong animations, auto-advance, result screen
+2. **FlashcardView** — 179 cards with 3D flip animation, category filter pills, search bar, "Öğrendim" toggle
+3. **QuizView** — 130 multiple choice questions, correct/wrong animations, auto-advance, result screen
 
 ### Persistence (UserDefaults)
 
@@ -49,8 +49,8 @@ All persisted via `DataManager` with JSON-encoded `Set<Int>` and `[Int: String]`
 
 `IlkYardimApp/Resources/` contains the Bundle-included copies of `data/*.json`:
 - `summaries.json` — 15 items: `{id, icon, title, color, body}`
-- `flashcards.json` — 104 items: `{id, category, icon, color, front, back}`
-- `questions.json` — 50 items: `{id, category, question, optionA-D, correctAnswer}`
+- `flashcards.json` — 179 items: `{id, category, icon, color, front, back}`
+- `questions.json` — 130 items: `{id, category, question, optionA-D, correctAnswer}`
 
 ## Design Conventions
 
@@ -67,4 +67,4 @@ App shows a one-time disclaimer (DisclaimerView) on first launch:
 - Educational purpose, not a substitute for professional medical advice
 - Call 112 in real emergencies
 - Original content protected under FSEK 5846
-- © 2025 İlk Yardım App. All rights reserved.
+- © 2026 İlk Yardım App. All rights reserved.
