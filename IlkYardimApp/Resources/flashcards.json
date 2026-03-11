@@ -165,7 +165,7 @@
     "icon": "⚡",
     "color": "#2ECC71",
     "front": "OED çeşitleri?",
-    "back": "Tam otomatik: Şoku KENDİSİ verir\nYarı otomatik: ŞOK DÜĞMESINE ilkyardımcı basar\n\nHer ikisi de sesli/görsel komutlarla yönlendirir"
+    "back": "Tam otomatik: Şoku KENDİSİ verir\nYarı otomatik: ŞOK DÜĞMESİNE ilkyardımcı basar\n\nHer ikisi de sesli/görsel komutlarla yönlendirir"
   },
   {
     "id": 22,
@@ -269,7 +269,7 @@
     "icon": "💨",
     "color": "#3498DB",
     "front": "Hamile/obez kişide tıkanıklık?",
-    "back": "Karın basısı YERINE → GÖĞÜS BASISI\n(Hamileliğin 20. hafta ve sonrası)\n\nArkadan göğsü sar, iman tahtası alt yarısı"
+    "back": "Karın basısı YERİNE → GÖĞÜS BASISI\n(Hamileliğin 20. hafta ve sonrası)\n\nArkadan göğsü sar, iman tahtası alt yarısı"
   },
   {
     "id": 35,
@@ -533,7 +533,7 @@
     "icon": "🤕",
     "color": "#D35400",
     "front": "Boyun/omurga yaralanması?",
-    "back": "Belirti: Ağrı, duyu kaybı, kuvvet kaybı, uyuşma\n\n• HARİKET ETTİRME\n• Baş-boyun SABİT tut\n• Bilinç kapalı → baş-boyun-omurga hizasıyla derlenme"
+    "back": "Belirti: Ağrı, duyu kaybı, kuvvet kaybı, uyuşma\n\n• HAREKET ETTİRME\n• Baş-boyun SABİT tut\n• Bilinç kapalı → baş-boyun-omurga hizasıyla derlenme"
   },
   {
     "id": 68,
@@ -645,7 +645,7 @@
     "icon": "🦴",
     "color": "#16A085",
     "front": "Çıkık nedir ve ilk yardım?",
-    "back": "Eklem yüzeylerinin tamamen ayrılması\n\n• HARİKET ETTİRME, yerine OTURTMA\n• Beze sarılı buz (max 20 dk)\n• Omurga çıkığı → omurilik hasarı → felç\n• Şüphede → kırık kabul et"
+    "back": "Eklem yüzeylerinin tamamen ayrılması\n\n• HAREKET ETTİRME, yerine OTURTMA\n• Beze sarılı buz (max 20 dk)\n• Omurga çıkığı → omurilik hasarı → felç\n• Şüphede → kırık kabul et"
   },
   {
     "id": 82,
@@ -693,7 +693,7 @@
     "icon": "🐍",
     "color": "#27AE60",
     "front": "Denizanası sokması ilk yardım?",
-    "back": "• OVMA, dokunaçları kredi kartıyla kazı\n• DENİZ SUYU ile yıka\n\n❌ TATLI SU (zehir açığa çıkar)\n❌ Basınçlı bandaj"
+    "back": "• ❌ OVMA, dokunaçları kredi kartıyla kazı\n• DENİZ SUYU ile yıka\n\n❌ TATLI SU (zehir açığa çıkar)\n❌ Basınçlı bandaj"
   },
   {
     "id": 88,
@@ -805,7 +805,7 @@
     "icon": "👁️",
     "color": "#34495E",
     "front": "Göze yabancı cisim ilk yardım?",
-    "back": "✅ Elleri yıka, OVALAMA\n✅ Burundan → DIŞA suyla yıka\n✅ Gömülü cisim → ÇIKARMA\n\nAlternatif: Üst kapağı alta çek, fincan su, yumuşak peçete"
+    "back": "✅ Elleri yıka ❌ Gözü OVALAMA\n✅ Burundan → DIŞA suyla yıka\n✅ Gömülü cisim → ÇIKARMA\n\nAlternatif: Üst kapağı alta çek, fincan su, yumuşak peçete"
   },
   {
     "id": 102,
@@ -829,7 +829,7 @@
     "icon": "👁️",
     "color": "#34495E",
     "front": "Yutulan yabancı cisim?",
-    "back": "• Sakinleştir, ne yuttuğunu öğren\n• KUSTURMA\n\nACİL: Pil, sigara, ilaç, zehirli bitki, keskin nesne\nMide ağrısı, kanlı dışkılama → sağlık kuruluşu"
+    "back": "• Sakinleştir, ne yuttuğunu öğren\n❌ KUSTURMA\n\nACİL: Pil, sigara, ilaç, zehirli bitki, keskin nesne\nMide ağrısı, kanlı dışkılama → sağlık kuruluşu"
   },
   {
     "id": 105,
@@ -868,8 +868,8 @@
     "category": "Genel Bilgiler",
     "icon": "🏥",
     "color": "#E74C3C",
-    "front": "Hasta hikayesi almada sorulacak sorular?",
-    "back": "S → Şikâyet: Ne şikayetin var?\nA → Alerji: İlaç/besin alerjin var mı?\nM → Medikasyon: Sürekli ilaç kullanıyor musun?\nG → Geçmiş: Kronik hastalık/ameliyat var mı?\nS → Son yemek: En son ne zaman yedin?\nO → Olay: Nasıl oldu, ne kadar önce?\n\n⚠️ Hikaye alırken sakin ve güven verici ol"
+    "front": "Hasta hikâyesi almada sorulacak sorular?",
+    "back": "S → Şikâyet: Ne şikâyetin var?\nA → Alerji: İlaç/besin alerjin var mı?\nM → Medikasyon: Sürekli ilaç kullanıyor musun?\nG → Geçmiş: Kronik hastalık/ameliyat var mı?\nS → Son yemek: En son ne zaman yedin?\nO → Olay: Nasıl oldu, ne kadar önce?\n\n⚠️ Hikâye alırken sakin ve güven verici ol"
   },
   {
     "id": 110,
@@ -1213,7 +1213,7 @@
     "icon": "🦴",
     "color": "#16A085",
     "front": "Açık kırık ilk yardım farkları?",
-    "back": "KAPALI KIRIKTAKI TEK FARKLAR:\n\n✅ Önce kanamanın kontrolü\n→ Temiz bezle hafif bası (kemiğe değmeden)\n\n✅ Temiz örtü ile yara kapatılır\n→ Enfeksiyon riski azaltılır\n\n✅ Bası bandajı ile kanamayı kontrol et\n\n❌ Dışarıda görünen kemiği GERİ İTME\n❌ Kemiğe doğrudan BASTIRILMAZ\n❌ Kemiği YIKANMALİ diye temizleme\n\n⚠️ Açık kırık = enfeksiyon + kanama riski"
+    "back": "KAPALI KIRIKTAKI TEK FARKLAR:\n\n✅ Önce kanamanın kontrolü\n→ Temiz bezle hafif bası (kemiğe değmeden)\n\n✅ Temiz örtü ile yara kapatılır\n→ Enfeksiyon riski azaltılır\n\n✅ Bası bandajı ile kanamayı kontrol et\n\n❌ Dışarıda görünen kemiği GERİ İTME\n❌ Kemiğe doğrudan BASTIRILMAZ\n❌ Kemiği YIKANMALI diye temizleme\n\n⚠️ Açık kırık = enfeksiyon + kanama riski"
   },
   {
     "id": 153,
@@ -1253,7 +1253,7 @@
     "icon": "🐍",
     "color": "#27AE60",
     "front": "Kene çıkarma sonrası 30 gün takip?",
-    "back": "ÇIKARMA SONRASI:\n✅ Bölgeyi sabun-su ile yıka\n✅ Antiseptik uygula\n✅ Tarihi ve bölgeyi not et (fotoğraf)\n\n30 GÜN İÇİNDE İZLE:\n• Isırık çevresinde yayılan kızarıklık (boğa gözü = Lyme)\n• Ateş, kas ağrısı, yorgunluk\n• Döküntü\n\n→ Bu bulgular varsa HEMEn hekime git\n\nHASTALIKLAR:\n• KKKA: 1–14 gün kuluçka\n• Lyme: 3–30 gün kuluçka\n\n⚠️ Belirtisiz olsa da takip şart"
+    "back": "ÇIKARMA SONRASI:\n✅ Bölgeyi sabun-su ile yıka\n✅ Antiseptik uygula\n✅ Tarihi ve bölgeyi not et (fotoğraf)\n\n30 GÜN İÇİNDE İZLE:\n• Isırık çevresinde yayılan kızarıklık (boğa gözü = Lyme)\n• Ateş, kas ağrısı, yorgunluk\n• Döküntü\n\n→ Bu bulgular varsa HEMEN hekime git\n\nHASTALIKLAR:\n• KKKA: 1–14 gün kuluçka\n• Lyme: 3–30 gün kuluçka\n\n⚠️ Belirtisiz olsa da takip şart"
   },
   {
     "id": 158,
@@ -1277,7 +1277,7 @@
     "icon": "☠️",
     "color": "#F39C12",
     "front": "Zehirlenmeden korunma (çocuklar için güvenlik)?",
-    "back": "✅ İlaçları çocukların ulaşamayacağı kilitsiz dolaplarda tut\n✅ Temizlik ürünlerini mutfak/banyo altlarından kaldır\n✅ Orijinal ambalajında sakla (boş şişeye koyma)\n✅ Bitki gübresi, zirai ilaçları kilitle\n✅ 114 UZEM numarasını kaydet\n\n⚠️ 5 yaş altı → en riskli grup\n⚠️ Renkli/çekici ambalaj → çocuklara cazip gelir\n⚠️ Tanıdık ambalajlara başka şey koymak tehlikeli"
+    "back": "✅ İlaçları çocukların ulaşamayacağı kilitli dolaplarda tut\n✅ Temizlik ürünlerini mutfak/banyo altlarından kaldır\n✅ Orijinal ambalajında sakla (boş şişeye koyma)\n✅ Bitki gübresi, zirai ilaçları kilitle\n✅ 114 UZEM numarasını kaydet\n\n⚠️ 5 yaş altı → en riskli grup\n⚠️ Renkli/çekici ambalaj → çocuklara cazip gelir\n⚠️ Tanıdık ambalajlara başka şey koymak tehlikeli"
   },
   {
     "id": 161,
@@ -1301,7 +1301,7 @@
     "icon": "🔥",
     "color": "#E74C3C",
     "front": "Yanık dereceleri: 2. derece (kısmi kalınlık)?",
-    "back": "ETKİLENEN KATMAN: Epidermis + dermis üst tabakası\n\nBELİRTİLER:\n• Kabarcıklar (vezikül)\n• ŞİDDETLİ AĞRI\n• Kızarık, parlak, nemli cilt\n• Şişlik belirgin\n\nÖRNEK: Kaynar su, alev teması\n\nİYİLEŞME: 2–3 hafta, iz bırakabilir\n\n✅ Soğuk su (20 dk)\n✅ Streç film ile ört\n❌ KABARCIKları PATLATMA → enfeksiyon\n\n⚠️ Yüz, el, cinsel bölge, eklem yanıkları → mutlaka hastane"
+    "back": "ETKİLENEN KATMAN: Epidermis + dermis üst tabakası\n\nBELİRTİLER:\n• Kabarcıklar (vezikül)\n• ŞİDDETLİ AĞRI\n• Kızarık, parlak, nemli cilt\n• Şişlik belirgin\n\nÖRNEK: Kaynar su, alev teması\n\nİYİLEŞME: 2–3 hafta, iz bırakabilir\n\n✅ Soğuk su (20 dk)\n✅ Streç film ile ört\n❌ KABARCIKLARI PATLATMA → enfeksiyon\n\n⚠️ Yüz, el, cinsel bölge, eklem yanıkları → mutlaka hastane"
   },
   {
     "id": 164,
@@ -1397,7 +1397,7 @@
     "icon": "🔥",
     "color": "#E74C3C",
     "front": "Sıcak çarpması belirtileri (kuru cilt, 40°C+)?",
-    "back": "TANIM: Vücut sıcaklığının 40°C+ olması + termoregülasyon bozukluğu\n\nBELİRTİLER:\n• KUR CİLT (terleme mekanizması bozulmuş)\n• Vücut ısısı 40°C ve üzeri\n• Bilinç değişikliği, ajitasyon, koma\n• Hızlı-kuvvetli nabız\n• Hızlı nefes\n• Baş ağrısı, bulantı\n\nFARK:\n• Sıcak yorgunluğu → terleme VAR\n• Sıcak çarpması → terleme YOK (kuru cilt)\n\n⚠️ Sıcak çarpması hayati tehlike — HEMEN 112"
+    "back": "TANIM: Vücut sıcaklığının 41.1°C ve üstü + termoregülasyon bozukluğu\n\nBELİRTİLER:\n• KURU CİLT (terleme mekanizması bozulmuş)\n• Vücut ısısı 41.1°C ve üzeri\n• Bilinç değişikliği, ajitasyon, koma\n• Hızlı-kuvvetli nabız\n• Hızlı nefes\n• Baş ağrısı, bulantı\n\nFARK:\n• Sıcak yorgunluğu → terleme VAR\n• Sıcak çarpması → terleme YOK (kuru cilt)\n\n⚠️ Sıcak çarpması hayati tehlike — HEMEN 112"
   },
   {
     "id": 176,
